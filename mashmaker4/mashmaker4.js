@@ -303,7 +303,7 @@ var links = {
 	"remix.audio": "https://remix.audio/playlist/3085",
 	"mega.nz": "https://mega.nz/folder/QxVglBCY#t7g1p9OZGuhoAApYMyxNWg/folder/p5Fk0BhZ",
 	"YouTube": "https://www.youtube.com/@MinorArth",
-	"Facebook": "https://www.facebook.com/MinorArthMashups"
+	"Facebook": "https://www.facebook.com/MinorArthMashup"
 };
 
 loadPlaylist();

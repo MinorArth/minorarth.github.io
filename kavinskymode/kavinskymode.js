@@ -13,7 +13,7 @@ const IMAGE_TYPE = ".jpg";
 
 var links = {
 	"<": "..",
-	"Facebook": "https://www.facebook.com/MinorArthMashups",
+	"Facebook": "https://www.facebook.com/MinorArthMashup",
 	"remix.audio": "https://remix.audio/playlist/2449",
 	"YouTube": "https://www.youtube.com/@MinorArth"
 };

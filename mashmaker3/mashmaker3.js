@@ -198,7 +198,7 @@ var links = {
 	"<": "..",
 	"remix.audio": "https://remix.audio/playlist/2557",
 	"YouTube": "https://www.youtube.com/@MinorArth",
-	"Facebook": "https://www.facebook.com/MinorArthMashups"
+	"Facebook": "https://www.facebook.com/MinorArthMashup"
 };
 
 loadPlaylist();

@@ -17,7 +17,7 @@ const links = {
 	"DM Mashups vol. 2": "../dmvolume2",
 	"remix.audio": "https://remix.audio/playlist/2789",
 	"DM Mashup Videos": "https://www.youtube.com/watch?v=FD4xU1Oj8pE&list=PLUq5Z5VhjxM1p4sMIlk6zFlnBRW5hJt1r",
-	"Facebook": "https://www.facebook.com/MinorArthMashups",
+	"Facebook": "https://www.facebook.com/MinorArthMashup",
 	"\nAlbum cover: @StuffByMark": "https://www.stuffbymark.co.uk"
 };
 

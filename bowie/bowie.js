@@ -16,7 +16,7 @@ const links = {
 	"<": "..",
 	"remix.audio": "https://remix.audio/playlist/3015",
 	"Bowie Mashup Videos": "https://www.youtube.com/playlist?list=PLUq5Z5VhjxM36pI3MyJYdsRFr9eI2v7z6",
-	"Facebook": "https://www.facebook.com/MinorArthMashups"
+	"Facebook": "https://www.facebook.com/MinorArthMashup"
 };
 
 var items = [

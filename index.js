@@ -16,7 +16,7 @@ const IMAGE_TYPE = ".jpg";
 var links = {
 	"remix.audio": "https://remix.audio/profile/minorarth",
 	"YouTube": "https://www.youtube.com/@MinorArth",
-	"Facebook": "https://www.facebook.com/MinorArthMashups"
+	"Facebook": "https://www.facebook.com/MinorArthMashup"
 };
 
 var items = [
