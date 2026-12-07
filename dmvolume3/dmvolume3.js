@@ -220,8 +220,8 @@ var items = {
 			"file": "1678642852_1303291688_805195224.mp3",
 			"localFile": "Curses - Depeche Mode - Policy Of Surrender",
 			"sources": [
-			"Curses - Surrender | 2018",
-			"Depeche Mode - Policy Of Truth| 1990",
+				"Curses - Surrender | 2018",
+				"Depeche Mode - Policy Of Truth | 1990",
 			],
 			"title": "Policy Of Surrender",
 			"artists": "Curses / Depeche Mode"
@@ -268,7 +268,8 @@ var items = {
 				"Ghost | 2009"
 			],
 			"title": "Only When I Lose My Useless Ghost Curse",
-			"artists": "Receiver / Depeche Mode"
+			"artists": "Receiver / Depeche Mode",
+			"video": "https://youtu.be/k2Rwdx1zEvU"
 		},
 		{
 			"localFile": "Twin Peaks - Depeche Mode - I Feel You In The Pink Room",
