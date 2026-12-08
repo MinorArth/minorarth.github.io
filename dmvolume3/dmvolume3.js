@@ -50,6 +50,18 @@ var items = {
 			"artists": "Seal / Depeche Mode"
 		},
 		{
+			"id": 100067,
+			"file": "920478629_272456726_1018490452.mp3",
+			"localFile": "Fontaines DC - Depeche Mode - Come Back Marianne",
+			"sources": [
+				"Fontaines DC - Marianne | 2026",
+				"Depeche Mode - Come Back | 2009",
+				"Policy Of Truth | 1990"
+			],
+			"title": "Come Back Marianne",
+			"artists": "Fontaines DC / Depeche Mode"
+		},
+		{
 			"id": 81679,
 	        "file": "173181215_2077027146_1968628718.mp3",
 			"localFile": "Nine Inch Nails - Depeche Mode - As Alive As The Dead Of Night",
@@ -64,20 +76,11 @@ var items = {
 		{
 			"localFile": "Bjork - Depeche Mode - The Sinner In The Army Of Me",
 			"sources": [
-				"Björk - Army of Me | 1994",
+				"Björk - Army of Me | 1995",
 				"Depeche Mode - The Sinner in Me | 2005"
 			],
 			"title": "The Sinner In The Army Of Me",
 			"artists": "Björk / Depeche Mode"
-		},
-		{
-			"localFile": "Fontaines DC - Depeche Mode - Come Back Marianne",
-			"sources": [
-				"Fontaines DC - Marianne | 2026",
-				"Depeche Mode - Come Back | 2009"
-			],
-			"title": "Come Back Marianne",
-			"artists": "Fontaines DC / Depeche Mode"
 		},
 		{
 			"id": 37746,
@@ -252,7 +255,7 @@ var items = {
 			"localFile": "Peter Gabriel - Depeche Mode - Walking In The Dirt",
 			"sources": [
 				"Peter Gabriel - Digging In The Dirt | 1992",
-				"Depeche Mode - Walking in My Shoes |1993"
+				"Depeche Mode - Walking in My Shoes | 1993"
 			],
 			"title": "Walking In The Dirt",
 			"artists": "Peter Gabriel / Depeche Mode"
