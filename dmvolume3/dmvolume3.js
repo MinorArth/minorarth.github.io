@@ -166,7 +166,7 @@ var items = {
 			"localFile": "Radiohead - Depeche Mode - I Want All The Numbers",
 			"sources": [
 				"Radiohead | The Numbers | A Moon-Shaped Pool | 2016",
-				"Depeche Mode | I Want It All | Playing The Angel | 2005",
+				"Depeche Mode | I Want It All | 2005",
 				"Electric Six | Danger High Voltage | 2000"
 			],
 			"title": "I Want All The Numbers",
@@ -283,7 +283,7 @@ var items = {
 			"localFile": "Twin Peaks - Depeche Mode - I Feel You In The Pink Room",
 			"sources": [
 				"Angelo Badalamenti - The Pink Room | Twin Peaks: Fire walk with me | 1992",
-				"Twin Peaks - Depeche Mode - I Feel You | 1993"
+				"Depeche Mode - I Feel You | 1993"
 			],
 			"title": "I Feel You In The Pink Room",
 			"artists": "Twin Peaks / Depeche Mode"
