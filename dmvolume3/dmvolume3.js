@@ -63,7 +63,7 @@ var items = {
 		},
 		{
 			"id": 81679,
-	        "file": "173181215_2077027146_1968628718.mp3",
+			"file": "173181215_2077027146_1968628718.mp3",
 			"localFile": "Nine Inch Nails - Depeche Mode - As Alive As The Dead Of Night",
 			"sources": [
 				"Nine Inch Nails - As Alive As You Need Me To Be | 2025",
@@ -91,7 +91,8 @@ var items = {
 				"Depeche Mode - Lilian | 2005"
 			],
 			"title": "Lilian | Tranz mix",
-			"artists": "Gorillaz / Depeche Mode"
+			"artists": "Gorillaz / Depeche Mode",
+			"links": { "Feel Good Dream": "../demondetournement?mode" }
 		},
 		{
 			"id": 18502,
@@ -99,10 +100,11 @@ var items = {
 			"localFile": "U2 - Depeche Mode - Do I Feel Loved",
 			"sources": [
 				"U2 - Do You Feel Loved ? | 1997",
-				"Depeche Mode - I Feel Loved | 2001",
+				"Depeche Mode - I Feel Loved + Dream On | 2001",
 			],
 			"title": "Do I Feel Loved ?",
-			"artists": "U2 / Depeche Mode"
+			"artists": "U2 / Depeche Mode",
+			"links": { "Lemon In My Eyes": "../dmvolume2?U2" }
 		},
 		{
 			"localFile": "Chris Rea - Depeche Mode - Josephine, I Send You All My Free Love",
@@ -165,7 +167,7 @@ var items = {
 				"Electric Six | Danger High Voltage | 2000"
 			],
 			"title": "I Want All The Numbers",
-			"artists": "Radiohead / Depeche Mode"
+			"artists": "Radiohead / Depeche Mode / Electric Six"
 		}
 	],
 	"Part 2": [
