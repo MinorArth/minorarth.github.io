@@ -303,7 +303,7 @@ var items = {
 			"songTitle": "Feel Good Dream",
 			"producer": "Minor Arth & DoM",
 			"artists": "Gorillaz / Depeche Mode",
-			"links": { "DoM version": "https://remix.audio/track/65742" }
+			"links": { "DoM version": "https://remix.audio/track/65742", "Lilian | Tranz mix": "../dmvolume3?gorillaz" }
 		},
 		{
 			"id": 28352,
