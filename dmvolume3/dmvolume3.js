@@ -77,7 +77,8 @@ var items = {
 			"localFile": "Bjork - Depeche Mode - The Sinner In The Army Of Me",
 			"sources": [
 				"Björk - Army of Me | 1995",
-				"Depeche Mode - The Sinner in Me | 2005"
+				"Depeche Mode - The Sinner in Me | 2005",
+				"Missy Elliott - Get Ur Freak On | 1998"
 			],
 			"title": "The Sinner In The Army Of Me",
 			"artists": "Björk / Depeche Mode"
@@ -100,7 +101,7 @@ var items = {
 			"localFile": "U2 - Depeche Mode - Do I Feel Loved",
 			"sources": [
 				"U2 - Do You Feel Loved ? | 1997",
-				"Depeche Mode - I Feel Loved + Dream On | 2001",
+				"Depeche Mode - I Feel Loved + Dream On | 2001"
 			],
 			"title": "Do I Feel Loved ?",
 			"artists": "U2 / Depeche Mode",
@@ -110,7 +111,7 @@ var items = {
 			"localFile": "Chris Rea - Depeche Mode - Josephine, I Send You All My Free Love",
 			"sources": [
 				"Chris Rea - Josephine | french edit | 1985",
-				"Depeche Mode - Freelove | 2001",
+				"Depeche Mode - Freelove | 2001"
 			],
 			"title": "Josephine, I Send You All My Free Love",
 			"artists": "Chris Rea / Depeche Mode"
