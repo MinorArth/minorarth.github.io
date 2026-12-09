@@ -240,7 +240,8 @@ var items = {
 			],
 			"title": "Lemon In My Eyes",
 			"artists": "U2 / Depeche Mode",
-			"video": "https://youtu.be/W8N-BNBRn00"
+			"video": "https://youtu.be/W8N-BNBRn00",
+			"links": { "Do I Feel Loved ?": "../dmvolume3?U2" }
 		},
 		{
 			"id": 80150,
