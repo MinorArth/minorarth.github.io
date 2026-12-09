@@ -25,6 +25,16 @@ var items = [
 		title: "Latest" 
 	},
 	{
+		url: "./dmvolume3",
+		title: "Playing Exciting Sounds",
+		artists: "Depeche Mode",
+		description: "Depeche Mode mashups volume 3",
+		producer: "Minor Arth",
+		image: "./dmvolume3/artwork/dmmashups-volume3.jpg",
+		release: "December 2026",
+		nbTracks: 26
+	},
+	{
 		url: "./skibilibop",
 		title: "Anniversaire SKiBiLiBoP",
 		producer: "Boot Of The Day",
