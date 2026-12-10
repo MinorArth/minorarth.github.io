@@ -17,6 +17,7 @@ const links = {
 	"<": "..",
 	"DM Mashups vol. 1": "../dmvolume1",
 	"vol. 2": "../dmvolume2",
+	"Mega": "https://mega.nz/folder/QxVglBCY#t7g1p9OZGuhoAApYMyxNWg/folder/glNRSb5A",
 	"remix.audio": "https://remix.audio/playlist/2791",
 	"DM Mashup Videos": "https://www.youtube.com/watch?v=FD4xU1Oj8pE&list=PLUq5Z5VhjxM1p4sMIlk6zFlnBRW5hJt1r",
 	"Facebook": "https://www.facebook.com/MinorArthMashup"
@@ -199,7 +200,8 @@ var items = {
 				"Depeche Mode - Jezebel | 2009"
 			],
 			"title": "Jezebel | Wilder mix",
-			"artists": "Recoil / Depeche Mode"
+			"artists": "Recoil / Depeche Mode",
+			"links": { "Download": links.Mega }
 		},
 		{
 			"id": 43097,
