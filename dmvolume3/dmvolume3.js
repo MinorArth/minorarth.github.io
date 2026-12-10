@@ -1,12 +1,13 @@
+const SITE_NAME = "Minor Arth mashup";
+const SITE_URL = "..";
 const LOGO_IMAGE = "../img/mam_white.png";
-const LOGO_TITLE = "Minor Arth";
-const LOGO_LINK = "..";
+const LOGO_TITLE = SITE_NAME;
+const LOGO_LINK =  SITE_URL;
 const ALBUM_TITLE = getMeta("og_title") || document.title;
 const ALBUM_DESCRIPTION = getMeta("og_description");
 const ALBUM_LINK = "https://www.mediafire.com/file/oa7hd8uha2cvwu8/MinorArth-DepecheModeMashups-volume3.zip/file";
 const ALBUM_ARTIST = "Minor Arth";
 const TRACK_LINK_PATH = "https://remix.audio/track/";
-// const AUDIO_PATH = "";
 const AUDIO_PATH = "https://remix.audio/uploads/tracks/";
 const IMAGE_PATH = "./artwork/";
 const AUDIO_TYPE = ".mp3";
@@ -14,11 +15,11 @@ const IMAGE_TYPE = ".jpg";
 const PLAYER_IMAGE = "./artwork/dmmashups-volume3.jpg";
 
 const links = {
-	"<": "..",
-	"DM Mashups vol. 1": "../dmvolume1",
-	"vol. 2": "../dmvolume2",
-	"Mega": "https://mega.nz/folder/QxVglBCY#t7g1p9OZGuhoAApYMyxNWg/folder/glNRSb5A",
+	"<<": SITE_URL,
+	"DM Mashups vol. 1": SITE_URL + "/dmvolume1",
+	"vol. 2": SITE_URL + "/dmvolume2",
 	"remix.audio": "https://remix.audio/playlist/2791",
+	"Mega": "https://mega.nz/folder/QxVglBCY#t7g1p9OZGuhoAApYMyxNWg/folder/glNRSb5A",
 	"DM Mashup Videos": "https://www.youtube.com/watch?v=FD4xU1Oj8pE&list=PLUq5Z5VhjxM1p4sMIlk6zFlnBRW5hJt1r",
 	"Facebook": "https://www.facebook.com/MinorArthMashup"
 };
@@ -137,7 +138,8 @@ var items = {
 				"Massive Attack - Teardrop | 1998"
 			],
 			"title": "I Am Your Teardrop",
-			"artists": "Depeche Mode / Massive Attack"
+			"artists": "Depeche Mode / Massive Attack",
+			"links": { "Depeche Massive ": SITE_URL + "/dmvolume2?massive" }
 		},
 		{
 			"id": 26770,
