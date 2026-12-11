@@ -169,7 +169,7 @@ var items = {
 			"title": "Wednesday's Dressed In Black",
 			"artists": "Danny Elfman / Depeche Mode",
 			"video": "https://youtu.be/1m3Xct6_BEM",
-			"links": { "Mash Celebration": "../dmmashcelebration?wednesday" }
+			"links": { "Mash Celebration": "../dmmashcelebration?wednesday", "AudioBoots Halloween 2025": "../ah2025?wednesday" }
 		},
 		{
 			"id": 61518,
