@@ -20,7 +20,7 @@ const links = {
 	"vol. 2": SITE_URL + "/dmvolume2",
 	"remix.audio": "https://remix.audio/playlist/2791",
 	"Mega": "https://mega.nz/folder/QxVglBCY#t7g1p9OZGuhoAApYMyxNWg/folder/glNRSb5A",
-	"DM Mashup Videos": "https://www.youtube.com/watch?v=FD4xU1Oj8pE&list=PLUq5Z5VhjxM1p4sMIlk6zFlnBRW5hJt1r",
+	"DM Mashup Videos": "https://www.youtube.com/playlist?list=PLUq5Z5VhjxM1p4sMIlk6zFlnBRW5hJt1r",
 	"Facebook": "https://www.facebook.com/MinorArthMashup"
 };
 
@@ -53,7 +53,8 @@ var items = {
 				"Depeche Mode - It's No Good | 1997"
 			],
 			"title": "Crazy's No Good",
-			"artists": "Seal / Depeche Mode"
+			"artists": "Seal / Depeche Mode",
+			"links": { "Harm's No Good": SITE_URL + "/dmvolume2?harm" }
 		},
 		{
 			"id": 100067,
@@ -77,7 +78,8 @@ var items = {
 			],
 			"title": "As Alive As The Dead Of Night",
 			"artists": "Nine Inch Nails / Depeche Mode",
-			"video": "https://youtu.be/R_7aqIwfIqM"
+			"video": "https://youtu.be/R_7aqIwfIqM",
+			"links": { "AudioBoots Halloween 2025": SITE_URL + "/ah2025?nine" }
 		},
 		{
 			"localFile": "Bjork - Depeche Mode - The Sinner In The Army Of Me",
@@ -99,7 +101,7 @@ var items = {
 			],
 			"title": "Lilian | Tranz mix",
 			"artists": "Gorillaz / Depeche Mode",
-			"links": { "Feel Good Dream": "../demondetournement?mode" }
+			"links": { "Feel Good Dream": SITE_URL + "/demondetournement?mode" }
 		},
 		{
 			"id": 18502,
@@ -111,7 +113,7 @@ var items = {
 			],
 			"title": "Do I Feel Loved ?",
 			"artists": "U2 / Depeche Mode",
-			"links": { "Lemon In My Eyes": "../dmvolume2?U2" }
+			"links": { "Lemon In My Eyes": SITE_URL + "/dmvolume2?U2" }
 		},
 		{
 			"localFile": "Chris Rea - Depeche Mode - Josephine, I Send You All My Free Love",
@@ -120,7 +122,9 @@ var items = {
 				"Depeche Mode - Freelove | 2001"
 			],
 			"title": "Josephine, I Send You All My Free Love",
-			"artists": "Chris Rea / Depeche Mode"
+			"artists": "Chris Rea / Depeche Mode",
+			"links": { "Osez Joséphine": "https://remix.audio/track/90382" }
+
 		},
 		{
 			"id": 94393,
@@ -131,7 +135,8 @@ var items = {
 				"Depeche Mode - Sea Of Sin | 1990"
 			],
 			"title": "The Sea Of Sin Is Mine",
-			"artists": "David Guetta / Depeche Mode"
+			"artists": "David Guetta / Depeche Mode",
+			"links": { "Serenissima Of Sin": SITE_URL + "/dmvolume2?sin" }
 		},
 		{
 			"localFile": "Depeche Mode - Massive Attack - I Am Your Teardrop",
@@ -141,7 +146,7 @@ var items = {
 			],
 			"title": "I Am Your Teardrop",
 			"artists": "Depeche Mode / Massive Attack",
-			"links": { "Depeche Massive ": SITE_URL + "/dmvolume2?massive" }
+			"links": { "Angel In Your Room": SITE_URL + "/dmvolume2?massive" }
 		},
 		{
 			"id": 26770,
@@ -186,7 +191,8 @@ var items = {
 				"Depeche Mode - Precious | 2005",
 			],
 			"title": "Precious Cherry",
-			"artists": "Chromatics / Depeche Mode"
+			"artists": "Chromatics / Depeche Mode",
+			"links": { "Love On The Windscreen": SITE_URL + "/dmvolume1?chromatics" }
 		},
 		{
 			"localFile": "Client - Depeche Mode - Radio Sympathy",
@@ -238,7 +244,8 @@ var items = {
 				"Depeche Mode - Policy Of Truth | 1990",
 			],
 			"title": "Policy Of Surrender",
-			"artists": "Curses / Depeche Mode"
+			"artists": "Curses / Depeche Mode",
+			"links": { "Surrender Celebration": SITE_URL + "/dmvolume1?surrender" }
 		},
 		{
 			"id": 57105,
@@ -303,7 +310,8 @@ var items = {
 				"Depeche Mode - Peace | 2009"
 			],
 			"title": "Peace Across The Universe",
-			"artists": "The Beatles / Depeche Mode"
+			"artists": "The Beatles / Depeche Mode",
+			"links": { "The Things You": SITE_URL + "/dmvolume1?beatles", "/ We Said Today": SITE_URL + "/mashmaker4?beatles" }
 		}
 	]
 };
