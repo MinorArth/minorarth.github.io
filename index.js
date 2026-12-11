@@ -14,6 +14,7 @@ const AUDIO_TYPE = ".mp3";
 const IMAGE_TYPE = ".jpg";
 
 var links = {
+	"Latest": "latest",
 	"remix.audio": "https://remix.audio/profile/minorarth",
 	"YouTube": "https://www.youtube.com/@MinorArth",
 	"Facebook": "https://www.facebook.com/MinorArthMashup"
@@ -23,6 +24,7 @@ var items = [
 	{ 
 		type: "category",
 		title: "Latest" 
+		url: "./latest",
 	},
 	{
 		url: "./dmvolume3",
