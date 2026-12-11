@@ -23,7 +23,7 @@ var links = {
 var items = [
 	{ 
 		type: "category",
-		title: "Latest" 
+		title: "Latest",
 		url: "./latest",
 	},
 	{
