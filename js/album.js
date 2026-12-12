@@ -35,12 +35,19 @@ var startItem = null;
 //window.onresize = () => albumTitle.innerText = innerWidth + " px / ";
 //onresize();
 
+const isEmpty = arr => !arr || !arr.length;
+const isNotEmpty = arr => arr && arr.length;
+const isNumber = v => typeof v == 'number';
+const isString = v => typeof v == 'string';
+const isFunction = v => typeof v == 'function';
 const isUrl = s => s && s.includes && s.includes("://");
 const useRemoteAudioFiles = () =>  isUrl(AUDIO_PATH);
 const useLocalAudioFiles  = () => !isUrl(AUDIO_PATH);
 const isObject = o => o && typeof(o) == 'object' && !Array.isArray(o);
 const getQueryString = () => substringBefore( substringAfter(document.location.href, "?"), "#");
 const getHash = () => substringAfter(document.location.hash, "#");
+const getFieldValue = (obj, field) => isFunction(field) ? field(obj) : isNotEmpty(field) ? obj[field] : obj;
+const getYear = i => i.published?.substring(0,4);
 
 function loadPlaylist()
 {
@@ -110,7 +117,7 @@ function loadPlaylist()
 		pl.forEach((p, i) => allPlaylists[p.title || p.id] = p);
 	}
 
-	if(isEmpty(producers)){
+	if(isEmpty(producers)) {
 		producers = allPlaylists.all.map(i => i.producer && i.producer.split(/\/|&/).map(i => i && i.trim()) ); //.filter(p => p && !p.includes("&")).sort();
 		var prod = [];
 		producers.forEach(p => p && (prod = prod.concat(...p)));
@@ -125,7 +132,7 @@ function loadPlaylist()
 
 	var plLinks = Object.keys(allPlaylists);
 	if(plLinks.length > 1)
-		plLinks.forEach(makePlaylistLink);
+		plLinks.forEach( v => makePlaylistLink(v,  () => setPlaylist(v) ));
 
 	setPlaylist();
 	if(playerImage) {
@@ -156,8 +163,9 @@ function setImage(img, src) {
 
 function setPlaylist(index) {
 	// console.log("setPlaylist", index);
-	if(!index) index = Object.keys(allPlaylists)[0];
-	if(index >= playlists.length - 1) index = "all";
+	if(!index) index = 0;
+	if(isNumber(index)) index = Object.keys(allPlaylists)[index];
+	if(!index) index = "all";
 	playlistName = index;
 
 	if(playerImage && PLAYER_IMAGE) {
@@ -172,6 +180,21 @@ function setPlaylist(index) {
 	items = allPlaylists[index];
 	refreshList();
 	return items;
+}
+
+function makeFilters(field)
+{
+	var values = distinctSplit(allPlaylists.all, field).sort();
+	if(values.length > 1)
+		values.forEach(v => makePlaylistLink(v, () => filterPlaylist(v, field) ));
+}
+
+function filterPlaylist(value, field) {
+	items = allPlaylists.all?.filter(i => {
+		var v = getFieldValue(i, field);
+		return v == value || v.includes && v.includes(value);
+	});
+	refreshList();
 }
 
 function makePlaylist(playlist) {
@@ -217,14 +240,22 @@ function reorder() {
 	return setPlaylist(playlistName);
 }
 
-const isEmpty = arr => !arr || !arr.length;
-const isNotEmpty = arr => arr && arr.length;
+function distinctSplit(arr, field) 
+{
+		var values = arr.map(i => getFieldValue(i, field)?.split(/\/|&/).map(i => i && i.trim()) ); //.filter(p => p && !p.includes("&")).sort();
+		var result = [];
+		values.forEach(p => p && (result = result.concat(...p)));
+		return distinct(result);
+}
 
 function distinct(arr, field)
 {
 	if(isEmpty(arr)) return [];
-	var values = arr.filter(i => i[field]).map(i => i[field]);
-	return Array.from(new Set(values));
+	var values = arr.filter(i => getFieldValue(i, field)).map(i => getFieldValue(i, field));
+	var obj = {};
+	values.forEach(v => obj[v] = v);
+	return Object.keys(obj);
+//	return Array.from(new Set(values));
 }
 
 function substringBefore(s, sub, last, stringOrEmpty, include, ignoreCase)
@@ -287,21 +318,23 @@ function displayLinks(containers)
 		});
 }
 
-function makePlaylistLink(pl, i) {
+function makePlaylistLink(pl, click) {
 	if(!pl) return;
 	var linkTemplate = document.querySelector("a.play-link-template");
 	var link = cloneTemplate(linkTemplate, playlistLinks);
 	link.innerText = pl;
-	link.onclick = () => setPlaylist(pl);
+	if(click)
+		link.onclick = click;
 }
 
 function refreshList() {
 	repeater.innerHTML = "";
 	template = document.querySelector("div." + viewMode.value);
 	items.forEach(displayPlaylistItem);
+	totalDuration.innerText = items.length + " tracks.";
 	if(totalDuration) {
 		var total = getTotalDuration(items);
-		totalDuration.innerText = total ?  "Total: " + formatTime(total) : "";
+		totalDuration.innerText += total ?  " Total: " + formatTime(total) : "";
 	}
 }
 
@@ -398,7 +431,10 @@ function displayPlaylistItem(item, i) {
 	if(description) description.innerHTML = itemDescription;
 
 	var link = el.querySelectorAll("a.url");
-	if(link && item.url) link.forEach(l => l.href = item.url);
+	link.forEach(l => {
+		if(item.url) l.href = item.url;
+		l.id = item.title?.toLowerCase().replace(" ", "-");
+	});
 
 	var img = el.querySelector("img.artwork");
 	if(img && item.image) {
