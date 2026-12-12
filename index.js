@@ -132,7 +132,8 @@ var items = [
 	},
 	{ 
 		type: "category",
-		title: "Solo Albums"
+		title: "Solo Albums",
+		url: "./mashmaker4",
 	},
 	{
 		url: "./mashmaker3",
