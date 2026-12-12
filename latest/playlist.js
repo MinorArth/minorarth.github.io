@@ -586,8 +586,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-07-02T06:51:13+00:00",
 		"artists": "Doris Days / Zero 7 / Gorillaz",
-		"title": "To Ulrike Mañana | Demon Détournement | Summer Booty 2025",
-		"image": "1484738175_1471209113_278823579.jpg"
+		"title": "To Ulrike Mañana",
+		"image": "1484738175_1471209113_278823579.jpg",
+		"links": { "Demon Détournement": SITE_URL + "/demondetournement", "Summer Booty 2025": "https://audioboots.org/Albums/SB2025" }
 	},
 	{
 		"id": 77502,
@@ -596,7 +597,8 @@ var items = [
 		"published": "2025-06-25T06:37:06+00:00",
 		"artists": "Garbage / Lady Gaga",
 		"title": "No Future In Bad Romance | Summer Booty 2025",
-		"image": "1812613738_1092426343_115107876.jpg"
+		"image": "1812613738_1092426343_115107876.jpg",
+		"links": { "Summer Booty 2025": "https://audioboots.org/Albums/SB2025" }
 	},
 	{
 		"id": 77229,
@@ -607,6 +609,7 @@ var items = [
 		"title": "Wouldn't It Be Nice On Melancholy Hill ?",
 		"image": "531782907_2018216194_2055989994.jpg"
 	},
+/*
 	{
 		"id": 76003,
 		"file": "407584130_1151349611_2091194948.mp3",
@@ -679,6 +682,7 @@ var items = [
 		"title": "Born To Run In The White Light | Steff St Moore | Demon Detournement",
 		"image": "1888850673_572884127_64782394.jpg"
 	},
+*/
 	{
 		"id": 75830,
 		"file": "385348153_1920679167_736910152.mp3",
@@ -1935,8 +1939,8 @@ var items = [
 		"file": "2094030825_839618431_1205816882.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-03-28T19:08:26+00:00",
-		"artists": "You need to",
-		"title": "Gorillaz / Taylor Swift / M.I.A. -",
+		"title": "You Need To Calm Down The House",
+		"artists": "Gorillaz / Taylor Swift / M.I.A.",
 		"image": "1703065764_1122487973_434949525.jpg"
 	},
 	{
@@ -2358,7 +2362,7 @@ var items = [
 		"file": "594846112_2103974427_659376619.mp3",
 		"producer": "Minor Arth",
 		"published": "2020-10-13T00:21:59+00:00",
-		"artists": "Lana Del Rey & Bob Moses",
+		"artists": "Lana Del Rey / Bob Moses",
 		"title": "Tearing Up Blue Jeans",
 		"image": "1083971073_1540402542_2056687936.jpg"
 	},
@@ -2367,7 +2371,7 @@ var items = [
 		"file": "440126202_751243427_188274085.mp3",
 		"producer": "Minor Arth",
 		"published": "2020-10-12T22:25:18+00:00",
-		"artists": "U2 & David Bowie",
+		"artists": "U2 / David Bowie",
 		"title": "With Or Without Heroes",
 		"image": "693927699_560582344_1020182788.jpg"
 	}
@@ -2376,3 +2380,6 @@ var items = [
 const PLAYER_IMAGE = IMAGE_PATH + items[0].image;
 
 loadPlaylist();
+makeFilters(getYear);
+// makeFilters("artists");
+filterPlaylist(new Date().getFullYear(), getYear);
