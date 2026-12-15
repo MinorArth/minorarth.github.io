@@ -255,7 +255,7 @@ var items = {
 			],
 			"title": "Serenissima Of Sin",
 			"artists": "DNA / Depeche Mode",
-			"links": { "The Sea Of Sin Is Mine": "../dmvolume3?sin" }
+			"links": { "The Sea Of Sin Is Mine": "../dmvolume3?mine" }
 		},
 		{
 			"id": 83898,
