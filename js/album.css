@@ -10,7 +10,7 @@
 	a, .number, .duration { color: #e7d1ac; }
 	.padding-tr {padding-top: 4px; padding-right: 4px;}
 	a:active { color: white; }
-	p.sources { color: #DDD; font-size: 10pt; }
+	.sources { color: #DDD; font-size: 10pt; }
 
 	div.playlist-template {
 		width: 494px;
