@@ -192,7 +192,7 @@ function makeFilters(field)
 function filterPlaylist(value, field) {
 	items = allPlaylists.all?.filter(i => {
 		var v = getFieldValue(i, field);
-		return v == value || v.includes && v.includes(value);
+		return v == value || isString(v) && v.includes(value);
 	});
 	refreshList();
 }
