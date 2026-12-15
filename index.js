@@ -36,13 +36,12 @@ var items = [
 		release: "December 2026",
 		nbTracks: 26
 	},
-	{
-		url: "./skibilibop",
-		title: "Anniversaire SKiBiLiBoP",
-		producer: "Boot Of The Day",
-		image: "https://remix.audio/uploads/media/1170299058_655743859_1059535128.jpg",
-		release: "October 2026",
-		nbTracks: 8
+	{ 
+		title: "Latest Mashups",
+		url: "./latest",
+		description: "+ by year",
+		producer: "Minor Arth",
+		image: "1776097760_1594834380_1481839478.jpg",
 	},
 	{
 		url: "./mashmaker4",
@@ -54,11 +53,19 @@ var items = [
 		nbTracks: 20
 	},
 	{
+		url: "./skibilibop",
+		title: "Anniversaire SKiBiLiBoP",
+		producer: "Boot Of The Day",
+		image: "1170299058_655743859_1059535128.jpg",
+		release: "October 2026",
+		nbTracks: 8
+	},
+	{
 		url: "./bowie",
 		title: "Bowie mashups",
 		artists: "David Bowie",
 		producer: "Minor Arth",
-		image: "https://remix.audio/uploads/media/230173176_1964376101_931889302.jpg",
+		image: "230173176_1964376101_931889302.jpg",
 		release: "January 2026",
 		nbTracks: 11
 	},
@@ -71,7 +78,7 @@ var items = [
 		title: "AudioBoots Halloween 2026",
 		description: "28 new Halloween mashups!",
 		producer: "AudioBoots",
-		image: "https://audioboots.org/Albums/AH2026/social/AH2026%20coming%20October%2013%20-%20square%201080x1080.jpg",
+		// image: "https://audioboots.org/Albums/AH2026/social/AH2026%20coming%20October%2013%20-%20square%201080x1080.jpg",
 		release: "October 2026",
 		nbTracks: 28
 	},
@@ -80,7 +87,7 @@ var items = [
 		title: "Summer Booty 2026",
 		description: "The Eternal Summer Mashup Compilation | 20th edition",
 		producer: "AudioBoots",
-		image: "https://audioboots.org/Albums/SB2026/assets/album_cover.jpg",
+		// image: "https://audioboots.org/Albums/SB2026/assets/album_cover.jpg",
 		release: "June 2026",
 		nbTracks: 58
 	},
@@ -117,7 +124,7 @@ var items = [
 		title: "Mashups To Knock Your Teeth Out! The Sequel",
 		description: "The raw energy of punk rock, the gritty vibes of grunge, and the powerful riffs of metal in 43 brand-new tracks by 10 producers",
 		producer: "AudioBoots",
-		image: "https://audioboots.org/Albums/M2KYTO2/assets/album_cover.jpg",
+		// image: "https://audioboots.org/Albums/M2KYTO2/assets/album_cover.jpg",
 		release: "March 2025",
 		nbTracks: 43
 	},
@@ -126,7 +133,7 @@ var items = [
 		title: "AudioBoots Acoustic Unplugged",
 		description: "25 acoustic / unplugged mashups by 9 producers",
 		producer: "AudioBoots",
-		image: "https://audioboots.org/Albums/AcousticUnplugged/assets/AudioBoots Unplugged.jpg",
+		image: "./acoustic-unplugged/assets/AudioBootsUnplugged.jpg",
 		release: "June 2023",
 		nbTracks: 25
 	},
@@ -201,7 +208,7 @@ var items = [
 		title: "Kraft Mode EP",
 		artists: "Kraftwerk / Depeche Mode",
 		producer: "Minor Arth",
-		image: "https://remix.audio/uploads/media/31169987_570877271_795201279.jpg",
+		image: "31169987_570877271_795201279.jpg",
 		release: "April 2024",
 		nbTracks: 4
 	},
@@ -210,7 +217,7 @@ var items = [
 		title: "Kavinsky Mode EP",
 		artists: "Kavinsky / Depeche Mode",
 		producer: "Minor Arth / Instamatic",
-		image: "https://remix.audio/uploads/media/640919013_785528246_1950469825.jpg",
+		image: "640919013_785528246_1950469825.jpg",
 		release: "November 2023",
 		nbTracks: 4
 	},
