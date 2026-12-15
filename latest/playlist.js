@@ -2055,7 +2055,8 @@ var items = [
 		"published": "2022-02-14T07:35:46+00:00",
 		"artists": "Depeche Mode / Sébastien Tellier",
 		"title": "Little 15 | Amour & Violence mix | DM vol. 1",
-		"image": "301411327_792073574_746777260.jpg"
+		"image": "301411327_792073574_746777260.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume3?tellier" }
 	},
 	{
 		"id": 28907,
@@ -2118,7 +2119,8 @@ var items = [
 		"published": "2021-12-08T05:20:42+00:00",
 		"artists": "Archive / Depeche Mode",
 		"title": "Wrong Pulse",
-		"image": "1524081444_795137241_1423155769.jpg"
+		"image": "1524081444_795137241_1423155769.jpg",
+		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?wrong" }
 	},
 	{
 		"id": 26504,
@@ -2126,7 +2128,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-11-29T07:08:39+00:00",
 		"artists": "Neon & Joy Division",
-		"title": "Love Will Tear Sky Diver Apart | Arte Minore remix",
+		"title": "Love Will Tear Sky Diver Apart",
 		"image": "1558729359_385251295_768655383.jpg"
 	},
 	{
@@ -2253,7 +2255,8 @@ var items = [
 		"published": "2021-06-28T03:48:58+00:00",
 		"artists": "Radiohead / Depeche Mode",
 		"title": "I Want All The Numbers",
-		"image": "300883607_235451134_1566074380.jpg"
+		"image": "300883607_235451134_1566074380.jpg",
+		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?radiohead" }
 	},
 	{
 		"id": 21884,
@@ -2261,8 +2264,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-06-18T18:44:09+00:00",
 		"artists": "Depeche Mode / David Bowie",
-		"title": "A Question of Time and Space, Boy | DM vol. 2 | Mash Celebration",
-		"image": "2109137829_1544444479_953500093.jpg"
+		"title": "A Question of Time and Space, Boy",
+		"image": "2109137829_1544444479_953500093.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume1?bowie", "Mash Celebration": SITE_URL + "/dmmashcelebration?bowie", "Bowie": SITE_URL + "/bowie" }
 	},
 	{
 		"id": 21713,
@@ -2280,7 +2284,8 @@ var items = [
 		"published": "2021-05-11T04:35:06+00:00",
 		"artists": "New Order & David Bowie",
 		"title": "Doubts Even In America",
-		"image": "1580021039_1097068330_1769703466.jpg"
+		"image": "1580021039_1097068330_1769703466.jpg",
+		"links": { "Bowie": SITE_URL + "/bowie" }
 	},
 	{
 		"id": 20479,
@@ -2306,7 +2311,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-03-09T19:49:31+00:00",
 		"artists": "Wall Of Voodoo / Joy Division / Kat Onoma",
-		"title": "The Mexican Radio Transmission | Joy of Voodoonoma",
+		"title": "The Mexican Radio Transmission",
 		"image": "1263700216_1998650632_883514128.jpg"
 	},
 	{
@@ -2316,15 +2321,16 @@ var items = [
 		"published": "2021-03-01T21:03:01+00:00",
 		"artists": "Depeche Mode / Receiver",
 		"title": "Only When I Lose My Useless Ghost Curse",
-		"image": "1218727003_1904559271_2105981447.jpg"
+		"image": "1218727003_1904559271_2105981447.jpg",
+		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?ghost" }
 	},
 	{
 		"id": 19956,
 		"file": "714876179_71994319_1510696114.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-02-24T06:50:41+00:00",
-		"artists": "Cure Organism",
-		"title": "Close To Famous | The Cure vs Superorganism",
+		"artists": "The Cure / Superorganism",
+		"title": "Close To Famous",
 		"image": "1754702449_82155195_1270705720.jpg"
 	},
 	{
@@ -2333,8 +2339,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-02-15T19:24:33+00:00",
 		"artists": "Pink Floyd / Depeche Mode",
-		"title": "One Of These Clean Days | DM vol. 1",
-		"image": "1355645944_1124524783_860623310.jpg"
+		"title": "One Of These Clean Days",
+		"image": "1355645944_1124524783_860623310.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?clean" }
 	},
 	{
 		"id": 19519,
@@ -2351,8 +2358,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-01-18T19:17:02+00:00",
 		"artists": "Kraftwerk / Depeche Mode",
-		"title": "Halo Robots | DM vol. 1",
-		"image": "1517760380_736358051_722969622.jpg"
+		"title": "Halo Robots",
+		"image": "1517760380_736358051_722969622.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?robots" }
 	},
 	{
 		"id": 19402,
@@ -2360,8 +2368,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-01-18T19:09:13+00:00",
 		"artists": "Kraftwerk / Depeche Mode / The Stranglers",
-		"title": "Strange Model | DM vol. 1",
-		"image": "31169987_570877271_795201279.jpg"
+		"title": "Strange Model",
+		"image": "31169987_570877271_795201279.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?strange" }
 	},
 	{
 		"id": 19401,
@@ -2369,8 +2378,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-01-18T19:01:56+00:00",
 		"artists": "Kraftwerk / Depeche Mode",
-		"title": "People Are Numbers | DM vol. 1",
-		"image": "1325777255_834725289_978931676.jpg"
+		"title": "People Are Numbers",
+		"image": "1325777255_834725289_978931676.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?people" }
 	},
 	{
 		"id": 18968,
@@ -2387,8 +2397,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2020-11-24T22:02:30+00:00",
 		"artists": "The Cure / Depeche Mode",
-		"title": "Burn In My Shoes | DM mashups vol. 2",
-		"image": "668219395_1793510442_1524794310.jpg"
+		"title": "Burn In My Shoes",
+		"image": "668219395_1793510442_1524794310.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?cure" }
 	},
 	{
 		"id": 18502,
@@ -2397,7 +2408,9 @@ var items = [
 		"published": "2020-11-17T04:49:26+00:00",
 		"artists": "U2 / Depeche Mode",
 		"title": "Do I Feel Loved ?",
-		"image": "26727816_283974419_476104589.jpg"
+		"image": "26727816_283974419_476104589.jpg",
+		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?U2" }
+
 	},
 	{
 		"id": 18311,
@@ -2405,8 +2418,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2020-10-30T03:34:31+00:00",
 		"artists": "The Rolling Stones / Depeche Mode",
-		"title": "Gimme Disease | DM vol. 1",
-		"image": "1601254446_1897991313_212754089.jpg"
+		"title": "Gimme Disease",
+		"image": "1601254446_1897991313_212754089.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume1?gimme" }
 	},
 	{
 		"id": 18124,
@@ -2414,8 +2428,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2020-10-16T18:25:05+00:00",
 		"artists": "Depeche Mode / Curses",
-		"title": "Surrender Celebration | Mash Celebration | DM vol. 1",
-		"image": "538570564_1250100579_1044768237.jpg"
+		"title": "Surrender Celebration",
+		"image": "538570564_1250100579_1044768237.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?curses", "Mash Celebration": SITE_URL + "/dmmashcelebration" }
 	},
 	{
 		"id": 18059,
@@ -2423,8 +2438,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2020-10-13T00:34:05+00:00",
 		"artists": "U2 / Depeche Mode",
-		"title": "Lemon In My Eyes | DM mashups vol. 2",
-		"image": "1702650488_1814906009_851725403.jpg"
+		"title": "Lemon In My Eyes",
+		"image": "1702650488_1814906009_851725403.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?U2" }
 	},
 	{
 		"id": 18058,
