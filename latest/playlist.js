@@ -23,6 +23,15 @@ const links = {
 
 var items = [
 	{
+		"id": 100351,
+		"file": "1209029008_1004511086_547696630.mp3",
+		"producer": "Minor Arth",
+		"artists": "Fatboy Slim / Depeche Mode",
+		"title": "John The Revelator Is Here Right Now",
+		"image": "1749076038_263368421_1677441672.jpg",
+		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?john" }
+	},
+	{
 		"id": 100194,
 		"file": "564616742_1404854448_1599768221.mp3",
 		"producer": "Minor Arth",
@@ -32,7 +41,6 @@ var items = [
 		"tags": "DM mashups vol. 3",
 		"image": "1165689836_594803443_490117005.jpg",
 		"links": { "DM vol. 3": SITE_URL + "/dmvolume3" }
-
 	},
 	{
 		"id": 100067,
@@ -44,7 +52,6 @@ var items = [
 		"tags": "DM mashups vol. 3",
 		"image": "1739125498_1393360293_2080780743.jpg",
 		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?marianne" }
-
 	},
 	{
 		"id": 99599,
