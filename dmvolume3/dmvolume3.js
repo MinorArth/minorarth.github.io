@@ -81,7 +81,7 @@ var items = {
 			"title": "As Alive As The Dead Of Night",
 			"artists": "Nine Inch Nails / Depeche Mode",
 			"video": "https://youtu.be/R_7aqIwfIqM",
-			"links": { "AudioBoots Halloween 2025": SITE_URL + "/ah2025?nine" }
+			"links": { "Halloween 2025": SITE_URL + "/ah2025?nine" }
 		},
 		{
 			"localFile": "Bjork - Depeche Mode - The Sinner In The Army Of Me",
