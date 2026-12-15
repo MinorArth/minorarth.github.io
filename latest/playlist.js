@@ -160,7 +160,7 @@ var items = [
 		"title": "The Sea Of Sin Is Mine",
 		"tags": "Summer Booty 2026 | DM vol. 3",
 		"image": "1750082681_939595694_1254164265.jpg",
-		"links": { "Summer Booty 2026": SITE_URL + "/sb2026?sin", "Serenissima Of Sin": SITE_URL + "/dmvolume2?sin", "DM vol. 3": SITE_URL + "/dmvolume3?sin" }
+		"links": { "Summer Booty 2026": SITE_URL + "/sb2026?sin", "Serenissima Of Sin": SITE_URL + "/dmvolume2?sin", "DM vol. 3": SITE_URL + "/dmvolume3?mine" }
 	},
 	{
 		"id": 93759,
@@ -462,9 +462,9 @@ var items = [
 		"published": "2026-01-15T08:27:15+00:00",
 		"artists": "Duran Duran / Depeche Mode",
 		"title": "Here Is A Prayer To Save The House",
-		"tags": " Mash Celebration | DM vol. 2",
+		"tags": "Mash Celebration | DM vol. 2",
 		"image": "4984560_809471005_618423037.jpg",
-		"links": { "DM vol. 2":  "../dmvolume2?shaft" }
+		"links": { "DM vol. 2":  "../dmvolume2?duran" }
 	},
 	{
 		"id": 84910,
@@ -665,7 +665,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-06-25T06:37:06+00:00",
 		"artists": "Garbage / Lady Gaga",
-		"title": "No Future In Bad Romance | Summer Booty 2025",
+		"title": "No Future In Bad Romance",
 		"image": "1812613738_1092426343_115107876.jpg",
 		"links": { "Summer Booty 2025": "https://audioboots.org/Albums/SB2025" }
 	},
@@ -765,8 +765,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-02-27T00:08:06+00:00",
 		"artists": "Tears For Fears / Depeche Mode",
-		"title": "Never Shout Again | DM vol. 1",
-		"image": "1763003201_1123673197_196675649.jpg"
+		"title": "Never Shout Again",
+		"image": "1763003201_1123673197_196675649.jpg",
 	},
 	{
 		"id": 72355,
@@ -837,8 +837,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-12-29T08:16:57+00:00",
 		"artists": "The Beatles / Depeche Mode",
-		"title": "The Things You Said Today | A-side | DM vol. 1",
-		"image": "893997111_672924943_400995054.jpg"
+		"title": "The Things You Said Today | A-side",
+		"image": "893997111_672924943_400995054.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?things" }
 	},
 	{
 		"id": 69552,
@@ -847,7 +848,8 @@ var items = [
 		"published": "2024-12-18T18:15:01+00:00",
 		"artists": "Depeche Mode / The Beatles",
 		"title": "The Things We Said Today | B-side",
-		"image": "92876396_71318353_1684204332.jpg"
+		"image": "92876396_71318353_1684204332.jpg",
+		"links": { "Mashmaker 4": SITE_URL + "/dmvolume1?things" }
 	},
 	{
 		"id": 69215,
@@ -864,8 +866,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-11-21T18:06:35+00:00",
 		"artists": "Yello / Depeche Mode",
-		"title": "Lost Again In Silence | DM vol. 1",
-		"image": "2077564270_856786567_1690330215.jpg"
+		"title": "Lost Again In Silence",
+		"image": "2077564270_856786567_1690330215.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?lost" }
 	},
 	{
 		"id": 68228,
@@ -927,8 +930,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-09-25T18:09:18+00:00",
 		"artists": "Depeche Mode / Yeah Yeah Yeahs",
-		"title": "The Sun, The Wolf And The Rainfall | DM vol. 1",
-		"image": "2066350803_1203772279_2020924231.jpg"
+		"title": "The Sun, The Wolf And The Rainfall",
+		"image": "2066350803_1203772279_2020924231.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?wolf" }
 	},
 	{
 		"id": 65880,
@@ -936,8 +940,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-09-13T15:23:32+00:00",
 		"artists": "Berlin / Depeche Mode",
-		"title": "Take My Lust Away | Top Gun mix | Mash Celebration | DM vol. 1",
-		"image": "450943454_968738645_1625833535.jpg"
+		"title": "Take My Lust Away | Top Gun mix",
+		"image": "450943454_968738645_1625833535.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?lust" }
 	},
 	{
 		"id": 65624,
@@ -972,8 +977,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-08-08T18:56:27+00:00",
 		"artists": "New Order / Depeche Mode",
-		"title": "Just Can't Get Temptation | DM vol. 1 | Summer Booty 2024",
-		"image": "1502109165_497738085_506679187.jpg"
+		"title": "Just Can't Get Temptation",
+		"image": "1502109165_497738085_506679187.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?temptation", "Summer Booty 2024": "https://audioboots.org/Albums/SB2026" }
 	},
 	{
 		"id": 63479,
@@ -990,8 +996,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-07-03T18:19:02+00:00",
 		"artists": "The Silencers / Depeche Mode",
-		"title": "Bulletproof Policy Of Truth | DM vol. 1",
-		"image": "321378251_821947349_596519717.jpg"
+		"title": "Bulletproof Policy Of Truth",
+		"image": "321378251_821947349_596519717.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?policy" }
 	},
 	{
 		"id": 63064,
@@ -999,8 +1006,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-06-27T16:50:30+00:00",
 		"artists": "Gorillaz / The Kinks",
-		"title": "Feel Good On A Sunny Afternoon | Demon Détournement | Summer Booty 2024",
-		"image": "1549647980_1946119069_1358981353.jpg"
+		"title": "Feel Good On A Sunny Afternoon | Demon Détournement",
+		"image": "1549647980_1946119069_1358981353.jpg",
+		"links": { "Demon Détournement": SITE_URL + "/demondetournement", "Summer Booty 2024": "https://audioboots.org/Albums/SB2026" }
 	},
 	{
 		"id": 62768,
@@ -1008,8 +1016,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-06-21T06:23:21+00:00",
 		"artists": "The B-52s / Arcade Fire",
-		"title": "Rabbit Shack | Summer Booty 2024",
-		"image": "678783498_1418337008_317980991.jpg"
+		"title": "Rabbit Shack",
+		"image": "678783498_1418337008_317980991.jpg",
+		"links": { "Summer Booty 2024": "https://audioboots.org/Albums/SB2026" }
 	},
 	{
 		"id": 62446,
@@ -1017,8 +1026,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-06-12T17:04:46+00:00",
 		"artists": "The Cure / Depeche Mode",
-		"title": "Master And Servant Go To Bed | DM vol. 1",
-		"image": "438473383_727208601_1640531236.jpg"
+		"title": "Master And Servant Go To Bed",
+		"image": "438473383_727208601_1640531236.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?master" }
 	},
 	{
 		"id": 61518,
@@ -1026,8 +1036,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-05-20T17:21:09+00:00",
 		"artists": "Erik Satie / Depeche Mode",
-		"title": "It Doesn't Matter Two | Gnossienne 1 mix | Mash Celebration | DM vol. 2",
-		"image": "1263685590_1867772739_455808109.jpg"
+		"title": "It Doesn't Matter Two | Gnossienne 1 mix",
+		"image": "1263685590_1867772739_455808109.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?satie", "Mash Celebration": SITE_URL + "/dmmashcelebration?satie" }
 	},
 	{
 		"id": 60714,
@@ -1080,8 +1091,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-03-26T06:36:29+00:00",
 		"artists": "Indochine / Depeche Mode",
-		"title": "A Heart At Canary Bay | 80s Mashed vol. 7 | DM vol. 1",
-		"image": "1209501321_242983412_110846060.jpg"
+		"title": "A Heart At Canary Bay",
+		"image": "1209501321_242983412_110846060.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?canary", "80s Mashed vol. 7": "" }
 	},
 	{
 		"id": 59146,
@@ -1107,8 +1119,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-02-22T06:58:15+00:00",
 		"artists": "Massive Attack / Depeche Mode",
-		"title": "Harm's No Good | DM mashups vol. 2",
-		"image": "47222418_1383841975_1865675985.jpg"
+		"title": "Harm's No Good",
+		"image": "47222418_1383841975_1865675985.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?harm" }
 	},
 	{
 		"id": 57762,
@@ -1296,8 +1309,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-10-04T06:25:50+00:00",
 		"artists": "Kavinsky / Depeche Mode",
-		"title": "Something To Do In Autodrive | DM vol. 1",
-		"image": "776688174_1168472281_248581402.jpg"
+		"title": "Something To Do In Autodrive",
+		"image": "776688174_1168472281_248581402.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?kavinsky" }
 	},
 	{
 		"id": 52840,
@@ -1350,8 +1364,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-08-22T06:39:57+00:00",
 		"artists": "Depeche Mode / Mylène Farmer",
-		"title": "Balance Sans Contrefaçon | EN | DM vol. 1",
-		"image": "1917008411_1442662475_374910206.jpg"
+		"title": "Balance Sans Contrefaçon | EN",
+		"image": "1917008411_1442662475_374910206.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?farmer" }
 	},
 	{
 		"id": 51429,
@@ -1368,8 +1383,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-08-06T06:40:04+00:00",
 		"artists": "Depeche Mode / Taxi Girl",
-		"title": "Photographic Boy | Darc Room EN mix | DM vol. 1",
-		"image": "568306564_672843720_1722267045.jpg"
+		"title": "Photographic Boy | Darc Room EN mix",
+		"image": "568306564_672843720_1722267045.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?taxi" }
 	},
 	{
 		"id": 50857,
@@ -1386,8 +1402,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-07-06T16:15:15+00:00",
 		"artists": "New Order / Ace Of Base",
-		"title": "All That She Wants Is Someone Like You | Summer Booty 2023",
-		"image": "12507369_1535014313_909496101.jpg"
+		"title": "All That She Wants Is Someone Like You",
+		"image": "12507369_1535014313_909496101.jpg",
+		"links": { "Summer Booty 2023": "https://audioboots.org/Albums/SB2023" }
 	},
 	{
 		"id": 49555,
@@ -1404,8 +1421,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-06-22T05:43:25+00:00",
 		"artists": "The Beach Boys / Panda Bear / Sonic Boom",
-		"title": "The Edge Of Sloop John B | Summer Booty 2023",
-		"image": "682294955_656104649_1832632956.jpg"
+		"title": "The Edge Of Sloop John B",
+		"image": "682294955_656104649_1832632956.jpg",
+		"links": { "Summer Booty 2023": "https://audioboots.org/Albums/SB2023" }
 	},
 	{
 		"id": 49081,
@@ -1602,7 +1620,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-12-31T19:27:51+00:00",
 		"artists": "Miami Horror / New Order",
-		"title": "A Bizarre But Sometimes Perfect Love Triangle Kiss| GTA V",
+		"title": "A Bizarre But Sometimes Perfect Love Triangle Kiss | GTA V",
 		"image": "1756777588_1390268702_1702518483.jpg"
 	},
 	{
@@ -1620,8 +1638,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-12-16T05:57:13+00:00",
 		"artists": "Blur / John Lennon & Plastic Ono Band",
-		"title": "Happy Universal Xmas | AudioBoots Christmas Mashups 2022",
-		"image": "2081374487_327288522_575717561.jpg"
+		"title": "Happy Universal Xmas",
+		"image": "2081374487_327288522_575717561.jpg",
+		"links": { "AudioBoots Christmas Mashups 2022": "" }
 	},
 	{
 		"id": 40384,
@@ -1629,8 +1648,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-11-30T16:44:09+00:00",
 		"artists": "Moby / Depeche Mode",
-		"title": "Everything Lifts Me Up | DM vol. 1",
-		"image": "471523792_571946680_386698616.jpg"
+		"title": "Everything Lifts Me Up",
+		"image": "471523792_571946680_386698616.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?moby" }
 	},
 	{
 		"id": 40165,
@@ -1800,8 +1820,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-06-20T17:14:06+00:00",
 		"artists": "Depeche Mode / Chromatics",
-		"title": "Love On The Windscreen | Mash Celebration | DM vol. 1",
-		"image": "362413417_2117028290_242313076.jpg"
+		"title": "Love On The Windscreen",
+		"image": "362413417_2117028290_242313076.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?chromatics", "Mash Celebration": SITE_URL + "/dmmashcelebration?chromatics" }
 	},
 	{
 		"id": 34091,
@@ -1809,8 +1830,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-06-13T15:38:01+00:00",
 		"artists": "Depeche Mode / Kate Bush",
-		"title": "Running Stripped | Mash Celebration | DM vol. 2",
-		"image": "926543081_862430102_1217434315.jpg"
+		"title": "Running Stripped",
+		"image": "926543081_862430102_1217434315.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?kate", "Mash Celebration": SITE_URL + "/dmmashcelebration?kate" }
 	},
 	{
 		"id": 33957,
@@ -1982,7 +2004,7 @@ var items = [
 		"artists": "Depeche Mode / Sébastien Tellier",
 		"title": "Little 15 | Amour & Violence mix",
 		"image": "301411327_792073574_746777260.jpg",
-		"links": { "DM vol. 1": SITE_URL + "/dmvolume3?tellier" }
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?tellier" }
 	},
 	{
 		"id": 28907,
@@ -2192,7 +2214,7 @@ var items = [
 		"artists": "Depeche Mode / David Bowie",
 		"title": "A Question of Time and Space, Boy",
 		"image": "2109137829_1544444479_953500093.jpg",
-		"links": { "DM vol. 2": SITE_URL + "/dmvolume1?bowie", "Mash Celebration": SITE_URL + "/dmmashcelebration?bowie", "Bowie": SITE_URL + "/bowie" }
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?bowie", "Mash Celebration": SITE_URL + "/dmmashcelebration?bowie", "Bowie": SITE_URL + "/bowie" }
 	},
 	{
 		"id": 21713,
