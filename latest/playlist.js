@@ -212,7 +212,7 @@ var items = [
 		"title": "The World Is Not Enough When I Lose Myself",
 		"tags": "DM vol. 2 | MashingTooMuchTV",
 		"image": "258328423_1643025691_123156871.jpg",
-		"links": { "DM vol. 2":  "../dmvolume2?world", "Mashing Too Much TV": "../m2mtv?world" }
+		"links": { "DM vol. 2":  SITE_URL + "/dmvolume2?world", "Mashing Too Much TV": SITE_URL + "/m2mtv?world" }
 	},
 	{
 		"id": 91826,
@@ -234,7 +234,7 @@ var items = [
 		"title": "Halo | Shaft mix",
 		"tags": "DM vol. 2",
 		"image": "2064715897_867373106_356381962.jpg",
-		"links": { "DM vol. 2":  "../dmvolume2?shaft" }
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?shaft" }
 	},
 	{
 		"id": 91298,
@@ -254,7 +254,7 @@ var items = [
 		"title": "9,000 Serpent Miles",
 		"tags": "Mashmaker 4",
 		"image": "62424416_1457729924_465811239.jpg",
-		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4" }
+		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4?zanias" }
 	},
 	{
 		"id": 90697,
@@ -265,7 +265,7 @@ var items = [
 		"title": "Little 15 | Space Opera mix",
 		"tags": "DM vol. 2",
 		"image": "457707903_1858840300_429933187.jpg",
-		"links": { "DM vol. 2":  "../dmvolume2?marouani" }
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?marouani" }
 	},
 	{
 		"id": 90382,
@@ -285,7 +285,7 @@ var items = [
 		"title": "Better With A Brother | Mufasa | Peanuts",
 		"tags": "MashingTooMuchTV",
 		"image": "198908489_1363411283_1844982261.jpg",
-		"links": { "Mashing Too Much TV": "../m2mtv?better" }
+		"links": { "Mashing Too Much TV": SITE_URL + "/m2mtv?better" }
 	},
 	{
 		"id": 89819,
@@ -305,7 +305,7 @@ var items = [
 		"title": "One Caress To Death",
 		"tags": "DM vol. 2",
 		"image": "1362557354_725264792_497116195.jpg",
-		"links": { "DM vol. 2":  "../dmvolume2?type" }
+		"links": { "DM vol. 2":  SITE_URL + "/dmvolume2?type" }
 	},
 	{
 		"id": 89226,
@@ -404,7 +404,7 @@ var items = [
 		"title": "Yuve Yu Jesus",
 		"tags": "DM vol. 2",
 		"image": "117670729_1007732510_1935033895.jpg",
-		"links": { "DM vol. 2":  "../dmvolume2?yuve" }
+		"links": { "DM vol. 2":  SITE_URL + "/dmvolume2?yuve" }
 	},
 	{
 		"id": 86309,
@@ -415,7 +415,7 @@ var items = [
 		"title": "Everybody's Got To Learn The Truth",
 		"tags": "DM vol. 2",
 		"image": "269636942_1764967492_285099587.jpg",
-		"links": { "DM vol. 2":  "../dmvolume2?korgis" }
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?korgis" }
 	},
 	{
 		"id": 85995,
@@ -453,7 +453,7 @@ var items = [
 		"title": "I'm Afraid Of A Gun",
 		"tags": "DM vol. 2",
 		"image": "1199936640_244568952_355819890.jpg",
-		"links": { "DM vol. 2":  "../dmvolume2?afraid" }
+		"links": { "DM vol. 2":  SITE_URL + "/dmvolume2?afraid" }
 	},
 	{
 		"id": 85225,
@@ -464,7 +464,7 @@ var items = [
 		"title": "Here Is A Prayer To Save The House",
 		"tags": "Mash Celebration | DM vol. 2",
 		"image": "4984560_809471005_618423037.jpg",
-		"links": { "DM vol. 2":  "../dmvolume2?duran" }
+		"links": { "DM vol. 2":  SITE_URL + "/dmvolume2?duran" }
 	},
 	{
 		"id": 84910,
