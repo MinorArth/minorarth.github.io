@@ -28,8 +28,11 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-12-10T18:12:35+00:00",
 		"artists": "Depeche Mode / Babylon Zoo",
-		"title": "Animal Army In Chains | DM mashups vol. 3",
-		"image": "1165689836_594803443_490117005.jpg"
+		"title": "Animal Army In Chains",
+		"tags": "DM mashups vol. 3",
+		"image": "1165689836_594803443_490117005.jpg",
+		"links": { "DM vol. 3": SITE_URL + "/dmvolume3" }
+
 	},
 	{
 		"id": 100067,
@@ -37,8 +40,11 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-12-07T08:48:29+00:00",
 		"artists": "Fontaines DC / Depeche Mode",
-		"title": "Come Back Marianne | DM mashups vol. 3",
-		"image": "1739125498_1393360293_2080780743.jpg"
+		"title": "Come Back Marianne",
+		"tags": "DM mashups vol. 3",
+		"image": "1739125498_1393360293_2080780743.jpg",
+		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?marianne" }
+
 	},
 	{
 		"id": 99599,
@@ -73,8 +79,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-10-26T04:55:59+00:00",
 		"artists": "Tame Impala / Bat For Lashes",
-		"title": "What's A Girl To Dracula ? | AudioBoots Halloween 2026",
-		"image": "1303135874_1236503960_1426903226.jpg"
+		"title": "What's A Girl To Dracula ?",
+		"tags": "Halloween",
+		"image": "1303135874_1236503960_1426903226.jpg",
+		"links": { "Halloween 2026": SITE_URL + "/ah2026?tame" }
 	},
 	{
 		"id": 98064,
@@ -82,7 +90,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-10-22T16:02:00+00:00",
 		"artists": "Goldfrapp / Bat For Lashes / Culture Club",
-		"title": "Do You Really Want To Hurt A Lovely Girl ? | Halloween",
+		"title": "Do You Really Want To Hurt A Lovely Girl ?",
+		"tags": "Halloween",
 		"image": "1570768701_722805390_402104273.jpg"
 	},
 	{
@@ -91,8 +100,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-10-12T16:34:37+00:00",
 		"artists": "Nick Cave / PJ Harvey / Depeche Mode",
-		"title": "Don't Say You Love Henry Lee | AudioBoots Halloween 2026",
-		"image": "1567046635_695427697_458683917.jpg"
+		"title": "Don't Say You Love Henry Lee",
+		"tags": "Halloween",
+		"image": "1567046635_695427697_458683917.jpg",
+		"links": { "Halloween 2026": SITE_URL + "/ah2026?tame" }
 	},
 	{
 		"id": 97428,
@@ -100,7 +111,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-10-06T06:22:09+00:00",
 		"artists": "MC Solaar / Arlo Parks",
-		"title": "Caroline | anniversaire SKiBiLiBoP",
+		"title": "Caroline",
+		"links": { "anniversaire SKiBiLiBoP": SITE_URL + "/skibilibop" },
 		"image": "1577102287_1234688910_836529446.jpg"
 	},
 	{
@@ -145,8 +157,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-07-20T05:45:08+00:00",
 		"artists": "David Guetta / Depeche Mode",
-		"title": "The Sea Of Sin Is Mine | Summer Booty 2026 | DM vol. 3",
-		"image": "1750082681_939595694_1254164265.jpg"
+		"title": "The Sea Of Sin Is Mine",
+		"tags": "Summer Booty 2026 | DM vol. 3",
+		"image": "1750082681_939595694_1254164265.jpg",
+		"links": { "Summer Booty 2026": SITE_URL + "/sb2026?sin", "Serenissima Of Sin": SITE_URL + "/dmvolume2?sin", "DM vol. 3": SITE_URL + "/dmvolume3?sin" }
 	},
 	{
 		"id": 93759,
@@ -154,7 +168,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-07-09T06:43:41+00:00",
 		"artists": "Metallica / Ennio Morricone",
-		"title": "The Unforgiven Ecstasy Of Gold | Mashmaker 4",
+		"title": "The Unforgiven Ecstasy Of Gold",
+		"tags": "Mashmaker 4",
 		"image": "1511019123_888599412_710992387.jpg"
 	},
 	{
@@ -163,8 +178,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-07-03T06:13:05+00:00",
 		"artists": "Chris Rea / Sade",
-		"title": "Hang On To The Beach Operator | Summer Booty 2026 | Mashmaker 4",
-		"image": "2136550805_1013464274_1256933779.jpg"
+		"title": "Hang On To The Beach Operator",
+		"tags": "Summer Booty 2026 | Mashmaker 4",
+		"image": "2136550805_1013464274_1256933779.jpg",
+		"links": { "Summer Booty 2026": SITE_URL + "/sb2026?star", "Mashmaker 4": SITE_URL + "/mashmaker4" }
 	},
 	{
 		"id": 93457,
@@ -181,8 +198,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-06-22T05:12:26+00:00",
 		"artists": "Tame Impala / Chemical Brothers / Underworld",
-		"title": "Star Of Summer | Summer Booty 2026 | Mashmaker 4",
-		"image": "2110265191_1020054077_252067064.jpg"
+		"title": "Star Of Summer",
+		"tags": "Summer Booty 2026 | Mashmaker 4",
+		"image": "2110265191_1020054077_252067064.jpg",
+		"links": { "Summer Booty 2026": SITE_URL + "/sb2026?star", "Mashmaker 4": SITE_URL + "/mashmaker4" }
 	},
 	{
 		"id": 92189,
@@ -190,8 +209,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-06-10T16:35:32+00:00",
 		"artists": "Garbage / Depeche Mode",
-		"title": "The World Is Not Enough When I Lose Myself | DM vol. 2 | MashingTooMuchTV",
-		"image": "258328423_1643025691_123156871.jpg"
+		"title": "The World Is Not Enough When I Lose Myself",
+		"tags": "DM vol. 2 | MashingTooMuchTV",
+		"image": "258328423_1643025691_123156871.jpg",
+		"links": { "DM vol. 2":  "../dmvolume2?world", "Mashing Too Much TV": "../m2mtv?world" }
 	},
 	{
 		"id": 91826,
@@ -199,8 +220,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-06-04T07:44:34+00:00",
 		"artists": "Tycho / Joy Division / PJ Harvey",
-		"title": "Love Will Tear Us Apart | Daydream mix | Mashmaker 4",
-		"image": "827500937_1023543336_538303676.jpg"
+		"title": "Love Will Tear Us Apart | Daydream mix",
+		"tags": "Mashmaker 4",
+		"image": "827500937_1023543336_538303676.jpg",
+		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4" }
 	},
 	{
 		"id": 91469,
@@ -208,8 +231,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-05-25T17:25:39+00:00",
 		"artists": "Isaac Hayes / Depeche Mode",
-		"title": "Halo | Shaft mix | DM vol. 2",
-		"image": "2064715897_867373106_356381962.jpg"
+		"title": "Halo | Shaft mix",
+		"tags": "DM vol. 2",
+		"image": "2064715897_867373106_356381962.jpg",
+		"links": { "DM vol. 2":  "../dmvolume2?shaft" }
 	},
 	{
 		"id": 91298,
@@ -226,8 +251,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-05-14T16:51:39+00:00",
 		"artists": "Pendulum / Zanias",
-		"title": "9,000 Serpent Miles | 100% Australian | Mashmaker 4",
-		"image": "62424416_1457729924_465811239.jpg"
+		"title": "9,000 Serpent Miles",
+		"tags": "Mashmaker 4",
+		"image": "62424416_1457729924_465811239.jpg",
+		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4" }
 	},
 	{
 		"id": 90697,
@@ -235,8 +262,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-05-07T10:22:32+00:00",
 		"artists": "Didier Marouani / Depeche Mode",
-		"title": "Little 15 | Space Opera mix | DM vol. 2",
-		"image": "457707903_1858840300_429933187.jpg"
+		"title": "Little 15 | Space Opera mix",
+		"tags": "DM vol. 2",
+		"image": "457707903_1858840300_429933187.jpg",
+		"links": { "DM vol. 2":  "../dmvolume2?marouani" }
 	},
 	{
 		"id": 90382,
@@ -253,16 +282,18 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-04-27T08:39:52+00:00",
 		"artists": "Lin-Manuel Miranda / Meghan Trainor",
-		"title": "Better With A Brother | MashingTooMuchTV | Mufasa | Peanuts",
-		"image": "198908489_1363411283_1844982261.jpg"
+		"title": "Better With A Brother | Mufasa | Peanuts",
+		"tags": "MashingTooMuchTV",
+		"image": "198908489_1363411283_1844982261.jpg",
+		"links": { "Mashing Too Much TV": "../m2mtv?better" }
 	},
 	{
 		"id": 89819,
 		"file": "841212913_224039459_1599428853.mp3",
 		"producer": "Minor Arth",
 		"published": "2026-04-19T08:50:03+00:00",
-		"artists": "The Smiths / The Kiffness",
-		"title": "Sometimes I'm Alone | never ever mix | The Smithness",
+		"artists": "The Smiths / The Kiffness / The Smithness",
+		"title": "Sometimes I'm Alone | never ever mix",
 		"image": "1532747727_46729518_665663610.jpg"
 	},
 	{
@@ -271,8 +302,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-04-09T18:54:46+00:00",
 		"artists": "Type O Negative / Depeche Mode",
-		"title": "One Caress To Death | DM vol. 2",
-		"image": "1362557354_725264792_497116195.jpg"
+		"title": "One Caress To Death",
+		"tags": "DM vol. 2",
+		"image": "1362557354_725264792_497116195.jpg",
+		"links": { "DM vol. 2":  "../dmvolume2?type" }
 	},
 	{
 		"id": 89226,
@@ -280,8 +313,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-04-07T06:54:45+00:00",
 		"artists": "Rob Dougan / Type O Negative",
-		"title": "Clubbed You To Death | MashingTooMuchTV",
-		"image": "1041443355_1192348589_2129404809.jpg"
+		"title": "Clubbed You To Death",
+		"tags": "MashingTooMuchTV",
+		"image": "1041443355_1192348589_2129404809.jpg",
+		"links": { "Mashing Too Much TV": SITE_URL + "/m2mtv?jamiroquai" }
 	},
 	{
 		"id": 88976,
@@ -289,8 +324,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-04-01T05:55:46+00:00",
 		"artists": "Jamiroquai / Fontaines DC",
-		"title": "Starburster Underground | MashingTooMuchTV | Mashmaker 4",
-		"image": "1297376066_1274330096_1533861312.jpg"
+		"title": "Starburster Underground",
+		"tags": "MashingTooMuchTV | Mashmaker 4",
+		"image": "1297376066_1274330096_1533861312.jpg",
+		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4?jamiroquai", "Mashing Too Much TV": SITE_URL + "/m2mtv?jamiroquai" }
 	},
 	{
 		"id": 88711,
@@ -298,17 +335,21 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-03-26T20:08:32+00:00",
 		"artists": "Moby / Public Enemy",
-		"title": "Fight The Power's Extreme Ways | MashingTooMuchTV | Mashmaker 4",
-		"image": "871074345_2012512590_963641934.jpg"
+		"title": "Fight The Power's Extreme Ways",
+		"tags": "MashingTooMuchTV | Mashmaker 4",
+		"image": "871074345_2012512590_963641934.jpg",
+		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4?moby", "Mashing Too Much TV": SITE_URL + " /m2mtv?moby" }
 	},
 	{
 		"id": 88159,
 		"file": "1736637181_242876389_2077957925.mp3",
 		"producer": "Minor Arth",
 		"published": "2026-03-16T17:11:57+00:00",
-		"artists": "G Tom Mac / Depeche Mode",
-		"title": "The Lost Boys Celebration | LeeDM101 | Mash Celebration",
-		"image": "2046735582_910911530_566728520.jpg"
+		"artists": "G Tom Mac / Depeche Mode / LeeDM101",
+		"title": "The Lost Boys Celebration",
+		"tags": "Mash Celebration",
+		"image": "2046735582_910911530_566728520.jpg",
+		"links": { "Mash Celebration": SITE_URL + "/dmmashcelebration?lost" }
 	},
 	{
 		"id": 88158,
@@ -316,8 +357,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-03-16T17:04:37+00:00",
 		"artists": "Lifelike / Depeche Mode",
-		"title": "But Not Tonight | Electric mix | Mash Celebration",
-		"image": "969221217_1399423473_1852338806.png"
+		"title": "But Not Tonight | Electric mix",
+		"tags": "Mash Celebration",
+		"image": "969221217_1399423473_1852338806.png",
+		"links": { "Mash Celebration": SITE_URL + "/dmmashcelebration?lifelike" }
 	},
 	{
 		"id": 87934,
@@ -325,8 +368,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-03-12T18:16:28+00:00",
 		"artists": "Glass Animals / Depeche Mode",
-		"title": "World Full Of Black Mambo | Mash Celebration",
-		"image": "1288556120_1649405770_1448750447.jpg"
+		"title": "World Full Of Black Mambo",
+		"tags": "Mash Celebration",
+		"image": "1288556120_1649405770_1448750447.jpg",
+		"links": { "Mash Celebration": SITE_URL + "/dmmashcelebration?elton" }
 	},
 	{
 		"id": 87367,
@@ -334,8 +379,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-03-03T05:56:24+00:00",
 		"artists": "Elton John / Depeche Mode",
-		"title": "Song For Sometimes | Mash Celebration | DM vol. 2",
-		"image": "639959689_525807083_2014914432.jpg"
+		"title": "Song For Sometimes",
+		"tags": "Mash Celebration | DM vol. 2",
+		"image": "639959689_525807083_2014914432.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?elton", "Mash Celebration": SITE_URL + "/dmmashcelebration?elton" }
 	},
 	{
 		"id": 86892,
@@ -343,8 +390,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-02-24T07:45:52+00:00",
 		"artists": "Dido / Depeche Mode",
-		"title": "Enjoy The Silence | Hunter mix | DM Mashups vol. 2",
-		"image": "770989018_1058218053_106298799.jpg"
+		"title": "Enjoy The Silence | Hunter mix",
+		"tags": "DM vol. 2",
+		"image": "770989018_1058218053_106298799.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?dido" }
 	},
 	{
 		"id": 86605,
@@ -352,8 +401,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-02-17T07:52:05+00:00",
 		"artists": "The Hu / Depeche Mode",
-		"title": "Yuve Yu Jesus | DM Mashups vol. 2",
-		"image": "117670729_1007732510_1935033895.jpg"
+		"title": "Yuve Yu Jesus",
+		"tags": "DM vol. 2",
+		"image": "117670729_1007732510_1935033895.jpg",
+		"links": { "DM vol. 2":  "../dmvolume2?yuve" }
 	},
 	{
 		"id": 86309,
@@ -361,15 +412,17 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-02-10T07:09:48+00:00",
 		"artists": "The Korgis / Depeche Mode",
-		"title": "Everybody's Got To Learn The Truth | DM vol. 2",
-		"image": "269636942_1764967492_285099587.jpg"
+		"title": "Everybody's Got To Learn The Truth",
+		"tags": "DM vol. 2",
+		"image": "269636942_1764967492_285099587.jpg",
+		"links": { "DM vol. 2":  "../dmvolume2?korgis" }
 	},
 	{
 		"id": 85995,
 		"file": "1594308603_352483626_451700044.mp3",
 		"producer": "Minor Arth",
 		"published": "2026-02-04T07:22:30+00:00",
-		"artists": "New Order / Brigitte Bardot / Serge Gainsbourg",
+		"artists": "Brigitte Bardot / Serge Gainsbourg / New Order",
 		"title": "Bonnie and Clyde's Ultraviolence",
 		"image": "1409007275_732475290_2019291710.jpg"
 	},
@@ -397,8 +450,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-01-21T08:23:53+00:00",
 		"artists": "Depeche Mode / David Bowie",
-		"title": "I'm Afraid Of A Gun | DM vol. 2",
-		"image": "1199936640_244568952_355819890.jpg"
+		"title": "I'm Afraid Of A Gun",
+		"tags": "DM vol. 2",
+		"image": "1199936640_244568952_355819890.jpg",
+		"links": { "DM vol. 2":  "../dmvolume2?afraid" }
 	},
 	{
 		"id": 85225,
@@ -406,8 +461,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-01-15T08:27:15+00:00",
 		"artists": "Duran Duran / Depeche Mode",
-		"title": "Here Is A Prayer To Save The House | Mash Celebration | DM vol. 2",
-		"image": "4984560_809471005_618423037.jpg"
+		"title": "Here Is A Prayer To Save The House",
+		"tags": " Mash Celebration | DM vol. 2",
+		"image": "4984560_809471005_618423037.jpg",
+		"links": { "DM vol. 2":  "../dmvolume2?shaft" }
 	},
 	{
 		"id": 84910,
@@ -415,7 +472,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2026-01-08T07:30:23+00:00",
 		"artists": "David Bowie / Babylon Zoo",
-		"title": "Spaceman Oddity | Anniversary mix",
+		"title": "Spaceman Oddity",
 		"image": "571778401_1371646042_270440403.jpg"
 	},
 	{
@@ -434,7 +491,8 @@ var items = [
 		"published": "2025-12-23T18:58:01+00:00",
 		"artists": "Stranger Things / Depeche Mode / Pink Floyd",
 		"title": "My Favourite Stranger Things",
-		"image": "1513775971_295950411_1451611515.jpg"
+		"image": "1513775971_295950411_1451611515.jpg",
+		"links": { "Mash Celebration": SITE_URL + "/dmmashcelebration?stranger" }
 	},
 	{
 		"id": 84340,
@@ -442,7 +500,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-12-22T18:46:11+00:00",
 		"artists": "Stranger Things / MGMT",
-		"title": "Stranger Kids | Mashmaker 4",
+		"title": "Stranger Kids",
+		"tags": "Mashmaker 4",
 		"image": "1137948349_1136657195_15624229.jpg"
 	},
 	{
@@ -451,7 +510,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-12-18T05:36:07+00:00",
 		"artists": "Massive Attack / Depeche Mode",
-		"title": "Angel In Your Room | DM Mashups vol. 2",
+		"title": "Angel In Your Room",
+		"tags": "DM vol. 2",
 		"image": "1368099999_387005203_799673179.jpg"
 	},
 	{
@@ -460,7 +520,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-12-11T08:10:56+00:00",
 		"artists": "Garbage / Depeche Mode",
-		"title": "Mercy Crush | DM Mashups vol. 2",
+		"title": "Mercy Crush",
+		"tags": "DM vol. 2",
 		"image": "1049310295_754765804_2127245879.jpg"
 	},
 	{
@@ -469,7 +530,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-12-04T09:40:26+00:00",
 		"artists": "The Alan Parsons Project / Depeche Mode",
-		"title": "Nothing | Sirius mix | DM vol. 2",
+		"title": "Nothing | Sirius mix",
+		"tags": "DM vol. 2",
 		"image": "550138127_587874745_776135225.jpg"
 	},
 	{
@@ -478,7 +540,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-11-28T05:07:46+00:00",
 		"artists": "Mesh / Depeche Mode",
-		"title": "New Dress | Defender mix | Mash Celebration | DM vol. 2",
+		"title": "New Dress | Defender mix",
+		"tags": "DM vol. 2",
 		"image": "1721698455_164388453_1294626891.jpg"
 	},
 	{
@@ -487,7 +550,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-11-17T07:24:45+00:00",
 		"artists": "Led Zeppelin / Depeche Mode",
-		"title": "I Feel The Levee Break | DM mashups vol. 2",
+		"title": "I Feel The Levee Break",
+		"tags": "DM vol. 2",
 		"image": "1366444173_1628357294_1966321918.jpg"
 	},
 	{
@@ -505,7 +569,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-10-22T06:21:09+00:00",
 		"artists": "Danny Elfman / Depeche Mode",
-		"title": "Wednesday's Dressed In Black | DM vol. 2 | AudioBoots Halloween 2025",
+		"title": "Wednesday's Dressed In Black",
+		"tags": "DM vol. 2  | AudioBoots Halloween 2025",
 		"image": "1390975516_249410697_761824185.jpg"
 	},
 	{
@@ -514,7 +579,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-10-14T04:36:02+00:00",
 		"artists": "Nine Inch Nails / Depeche Mode",
-		"title": "As Alive As The Dead Of Night | DM vol. 3 | Halloween 2025",
+		"title": "As Alive As The Dead Of Night",
+		"tags": "DM vol. 3 | AudioBoots Halloween 2025",
 		"image": "444395565_332140054_1712611197.jpg"
 	},
 	{
@@ -532,7 +598,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-09-03T05:36:05+00:00",
 		"artists": "DNA / Depeche Mode",
-		"title": "Serenissima Of Sin | DM Mashups vol. 2",
+		"title": "Serenissima Of Sin",
+		"tags": "DM vol. 2",
 		"image": "1610891585_272173004_812171673.jpg"
 	},
 	{
@@ -559,7 +626,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-07-18T06:01:28+00:00",
 		"artists": "Hans Zimmer / Depeche Mode",
-		"title": "Never Let Me Down Behind The Wheel | F1 mix | DM Mashups vol. 2",
+		"title": "Never Let Me Down Behind The Wheel | F1 mix",
+		"tags": "DM vol. 2",
 		"image": "1563885202_157130081_1283007341.jpg"
 	},
 	{
@@ -577,7 +645,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-07-10T04:57:09+00:00",
 		"artists": "Jean-Michel Jarre / Depeche Mode",
-		"title": "Waiting For The Night | Arpegiator mix | DM vol. 1",
+		"title": "Waiting For The Night | Arpegiator mix",
+		"tags": "DM vol. 1",
 		"image": "1697337059_946053160_98557722.jpg"
 	},
 	{
