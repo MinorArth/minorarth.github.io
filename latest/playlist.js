@@ -170,7 +170,8 @@ var items = [
 		"artists": "Metallica / Ennio Morricone",
 		"title": "The Unforgiven Ecstasy Of Gold",
 		"tags": "Mashmaker 4",
-		"image": "1511019123_888599412_710992387.jpg"
+		"image": "1511019123_888599412_710992387.jpg",
+		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4?ecstasy" }
 	},
 	{
 		"id": 93542,
@@ -181,7 +182,7 @@ var items = [
 		"title": "Hang On To The Beach Operator",
 		"tags": "Summer Booty 2026 | Mashmaker 4",
 		"image": "2136550805_1013464274_1256933779.jpg",
-		"links": { "Summer Booty 2026": SITE_URL + "/sb2026?star", "Mashmaker 4": SITE_URL + "/mashmaker4" }
+		"links": { "Summer Booty 2026": SITE_URL + "/sb2026?sade", "Mashmaker 4": SITE_URL + "/mashmaker4?sade" }
 	},
 	{
 		"id": 93457,
@@ -512,7 +513,8 @@ var items = [
 		"artists": "Massive Attack / Depeche Mode",
 		"title": "Angel In Your Room",
 		"tags": "DM vol. 2",
-		"image": "1368099999_387005203_799673179.jpg"
+		"image": "1368099999_387005203_799673179.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?angel" }
 	},
 	{
 		"id": 83898,
@@ -522,7 +524,8 @@ var items = [
 		"artists": "Garbage / Depeche Mode",
 		"title": "Mercy Crush",
 		"tags": "DM vol. 2",
-		"image": "1049310295_754765804_2127245879.jpg"
+		"image": "1049310295_754765804_2127245879.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?mercy" }
 	},
 	{
 		"id": 83613,
@@ -532,7 +535,8 @@ var items = [
 		"artists": "The Alan Parsons Project / Depeche Mode",
 		"title": "Nothing | Sirius mix",
 		"tags": "DM vol. 2",
-		"image": "550138127_587874745_776135225.jpg"
+		"image": "550138127_587874745_776135225.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?sirius" }
 	},
 	{
 		"id": 83386,
@@ -541,8 +545,9 @@ var items = [
 		"published": "2025-11-28T05:07:46+00:00",
 		"artists": "Mesh / Depeche Mode",
 		"title": "New Dress | Defender mix",
-		"tags": "DM vol. 2",
-		"image": "1721698455_164388453_1294626891.jpg"
+		"tags": "DM vol. 2 | Mash Celebration",
+		"image": "1721698455_164388453_1294626891.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?mesh" }
 	},
 	{
 		"id": 83021,
@@ -552,7 +557,8 @@ var items = [
 		"artists": "Led Zeppelin / Depeche Mode",
 		"title": "I Feel The Levee Break",
 		"tags": "DM vol. 2",
-		"image": "1366444173_1628357294_1966321918.jpg"
+		"image": "1366444173_1628357294_1966321918.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?levee" }
 	},
 	{
 		"id": 82332,
@@ -570,8 +576,9 @@ var items = [
 		"published": "2025-10-22T06:21:09+00:00",
 		"artists": "Danny Elfman / Depeche Mode",
 		"title": "Wednesday's Dressed In Black",
-		"tags": "DM vol. 2  | AudioBoots Halloween 2025",
-		"image": "1390975516_249410697_761824185.jpg"
+		"tags": "DM vol. 2 | AudioBoots Halloween 2025",
+		"image": "1390975516_249410697_761824185.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?elfman", "AudioBoots Halloween 2025": SITE_URL + "/ah2025?elfman" }
 	},
 	{
 		"id": 81679,
@@ -581,7 +588,8 @@ var items = [
 		"artists": "Nine Inch Nails / Depeche Mode",
 		"title": "As Alive As The Dead Of Night",
 		"tags": "DM vol. 3 | AudioBoots Halloween 2025",
-		"image": "444395565_332140054_1712611197.jpg"
+		"image": "444395565_332140054_1712611197.jpg",
+		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?alive", "AudioBoots Halloween 2025": SITE_URL + "/ah2025?alive" }
 	},
 	{
 		"id": 80741,
@@ -590,7 +598,8 @@ var items = [
 		"published": "2025-09-18T05:12:00+00:00",
 		"artists": "Air / Massive Attack",
 		"title": "Silver Woman's Safe From Harm",
-		"image": "2050854018_1512159394_1216791351.jpg"
+		"image": "2050854018_1512159394_1216791351.jpg",
+		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4" }
 	},
 	{
 		"id": 80150,
@@ -600,7 +609,8 @@ var items = [
 		"artists": "DNA / Depeche Mode",
 		"title": "Serenissima Of Sin",
 		"tags": "DM vol. 2",
-		"image": "1610891585_272173004_812171673.jpg"
+		"image": "1610891585_272173004_812171673.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?sin" }
 	},
 	{
 		"id": 79582,
@@ -628,7 +638,8 @@ var items = [
 		"artists": "Hans Zimmer / Depeche Mode",
 		"title": "Never Let Me Down Behind The Wheel | F1 mix",
 		"tags": "DM vol. 2",
-		"image": "1563885202_157130081_1283007341.jpg"
+		"image": "1563885202_157130081_1283007341.jpg",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?F1" }
 	},
 	{
 		"id": 78338,
@@ -647,7 +658,8 @@ var items = [
 		"artists": "Jean-Michel Jarre / Depeche Mode",
 		"title": "Waiting For The Night | Arpegiator mix",
 		"tags": "DM vol. 1",
-		"image": "1697337059_946053160_98557722.jpg"
+		"image": "1697337059_946053160_98557722.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?jarre" }
 	},
 	{
 		"id": 77799,
@@ -684,8 +696,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-05-15T18:56:02+00:00",
 		"artists": "Gorillaz / Depeche Mode",
-		"title": "Feel Good Dream | Minor Arth vs DoM | Demon Détournement",
-		"image": "239972798_1034212374_937146537.jpg"
+		"title": "Feel Good Dream | Minor Arth vs DoM",
+		"image": "239972798_1034212374_937146537.jpg",
+		"links": { "Demon Détournement": SITE_URL + "/demondetournement" }
 	},
 	{
 		"id": 75177,
@@ -693,8 +706,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-04-29T21:33:34+00:00",
 		"artists": "Björk / Massive Attack / Gorillaz",
-		"title": "Karma Days Lost On Venus | Demon Détournement",
-		"image": "1864916152_67865920_482588935.jpg"
+		"title": "Karma Days Lost On Venus",
+		"image": "1864916152_67865920_482588935.jpg",
+		"links": { "Demon Détournement": SITE_URL + "/demondetournement" }
 	},
 	{
 		"id": 74915,
@@ -702,8 +716,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-04-22T05:25:50+00:00",
 		"artists": "Gorillaz / Radiohead",
-		"title": "Last Lucky Souls | Demon Détournement",
-		"image": "1584970466_1227050238_2002959306.jpg"
+		"title": "Last Lucky Souls",
+		"image": "1584970466_1227050238_2002959306.jpg",
+		"links": { "Demon Détournement": SITE_URL + "/demondetournement" }
 	},
 	{
 		"id": 74709,
@@ -711,8 +726,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-04-17T06:42:49+00:00",
 		"artists": "Gorillaz / Prince / Radiohead / Vincent Price",
-		"title": "Intro | Demon Détournement",
-		"image": "549205241_1394535727_1494490251.jpg"
+		"title": "Intro",
+		"image": "549205241_1394535727_1494490251.jpg",
+		"links": { "Demon Détournement": SITE_URL + "/demondetournement" }
 	},
 	{
 		"id": 74708,
@@ -720,8 +736,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-04-17T06:33:08+00:00",
 		"artists": "Gorillaz / The Cure",
-		"title": "Lovesong Del Mañana | Demon Détournement",
-		"image": "1964401632_1763487520_923805718.jpg"
+		"title": "Lovesong Del Mañana",
+		"image": "1964401632_1763487520_923805718.jpg",
+		"links": { "Demon Détournement": SITE_URL + "/demondetournement" }
 	},
 	{
 		"id": 74402,
@@ -767,6 +784,7 @@ var items = [
 		"artists": "Tears For Fears / Depeche Mode",
 		"title": "Never Shout Again",
 		"image": "1763003201_1123673197_196675649.jpg",
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?shout" }
 	},
 	{
 		"id": 72355,
@@ -849,7 +867,7 @@ var items = [
 		"artists": "Depeche Mode / The Beatles",
 		"title": "The Things We Said Today | B-side",
 		"image": "92876396_71318353_1684204332.jpg",
-		"links": { "Mashmaker 4": SITE_URL + "/dmvolume1?things" }
+		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4?things" }
 	},
 	{
 		"id": 69215,
@@ -858,7 +876,8 @@ var items = [
 		"published": "2024-12-10T08:09:22+00:00",
 		"artists": "Peggy Lee / KaS Product",
 		"title": "Pussy Cat Fever",
-		"image": "494270352_718629766_939971483.jpg"
+		"image": "494270352_718629766_939971483.jpg",
+		"links": { "Mashmaker 3": SITE_URL + "/mashmaker3?kas" }
 	},
 	{
 		"id": 68423,
@@ -942,7 +961,7 @@ var items = [
 		"artists": "Berlin / Depeche Mode",
 		"title": "Take My Lust Away | Top Gun mix",
 		"image": "450943454_968738645_1625833535.jpg",
-		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?lust" }
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?lust", "Mash Celebration": SITE_URL + "/dmmashcelebration?lust" }
 	},
 	{
 		"id": 65624,
@@ -979,7 +998,7 @@ var items = [
 		"artists": "New Order / Depeche Mode",
 		"title": "Just Can't Get Temptation",
 		"image": "1502109165_497738085_506679187.jpg",
-		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?temptation", "Summer Booty 2024": "https://audioboots.org/Albums/SB2026" }
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?temptation", "Summer Booty 2024": "https://audioboots.org/Albums/SB2024" }
 	},
 	{
 		"id": 63479,
@@ -1083,7 +1102,8 @@ var items = [
 		"published": "2024-04-02T05:46:10+00:00",
 		"artists": "The Clash / The Rolling Stones / Blondie",
 		"title": "The Magnificent Miss Rapture | 80s Mashed vol. 7",
-		"image": "540094267_1004121154_1969074518.jpg"
+		"image": "540094267_1004121154_1969074518.jpg",
+		"links": { "80s Mashed vol. 7": "https://audioboots.org/Albums/80sMashed7", "Mashmaker 4": SITE_URL + "/mashmaker4?miss" }
 	},
 	{
 		"id": 59410,
@@ -1093,7 +1113,7 @@ var items = [
 		"artists": "Indochine / Depeche Mode",
 		"title": "A Heart At Canary Bay",
 		"image": "1209501321_242983412_110846060.jpg",
-		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?canary", "80s Mashed vol. 7": "" }
+		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?canary", "80s Mashed vol. 7": "https://audioboots.org/Albums/80sMashed7" }
 	},
 	{
 		"id": 59146,
@@ -1139,7 +1159,8 @@ var items = [
 		"published": "2024-02-14T15:52:34+00:00",
 		"artists": "Gorillaz / Womack & Womack",
 		"title": "Andromeda's Teardrops | Mashmaker 4",
-		"image": "1564648277_695565599_1631581346.jpg"
+		"image": "1564648277_695565599_1631581346.jpg",
+		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4?womack" }
 	},
 	{
 		"id": 57105,
@@ -1784,8 +1805,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-07-15T06:11:41+00:00",
 		"artists": "Gorillaz / Grandmaster Flash & The Furious Five",
-		"title": "The Message To Dirty Harry | Demon Détournement",
-		"image": "114991946_154100845_1646486748.jpg"
+		"title": "The Message To Dirty Harry",
+		"image": "114991946_154100845_1646486748.jpg",
+		"links": { "Demon Détournement": SITE_URL + "/demondetournement" }
 	},
 	{
 		"id": 35309,
@@ -2039,8 +2061,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-01-27T07:48:18+00:00",
 		"artists": "Manu Chao / Gorillaz / De La Soul",
-		"title": "Feel Bongo Bong, Inc. | Demon Détournement",
-		"image": "31400758_441426924_977964779.jpg"
+		"title": "Feel Bongo Bong, Inc.",
+		"image": "31400758_441426924_977964779.jpg",
+		"links": { "Demon Détournement": SITE_URL + "/demondetournement" }
 	},
 	{
 		"id": 28110,
