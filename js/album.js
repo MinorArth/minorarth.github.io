@@ -427,7 +427,7 @@ function displayPlaylistItem(item, i) {
 	if(title) title.innerHTML = itemTitle;
 
 	var description = el.querySelector(".description");
-	var itemDescription = [ item.description, item.release + " | " + item.nbTracks + " tracks" ].filter(s => s).join(separator);
+	var itemDescription = [ item.description, (item.release || "") + " | " + (item.nbTracks ? item.nbTracks + " tracks" : "") ].filter(s => s).join(separator);
 	if(description) description.innerHTML = itemDescription;
 
 	var link = el.querySelectorAll("a.url");
