@@ -258,6 +258,21 @@ function distinct(arr, field)
 //	return Array.from(new Set(values));
 }
 
+function plural(nb, word, pluralWord, none)
+{
+	if(nb===true && pluralWord) return pluralWord;
+	if(nb===true)  return word + "s";
+	if(nb===false) return word;
+	if(!nb) return none || "";
+	
+	if(nb > 1 && pluralWord)
+		word = pluralWord;
+	else if(nb > 1 && word[word.length-1] != "s") 
+		word += "s";
+
+	return nb + " " + word;
+}
+
 function substringBefore(s, sub, last, stringOrEmpty, include, ignoreCase)
 {
 	if(!s) return s;
@@ -331,10 +346,10 @@ function refreshList() {
 	repeater.innerHTML = "";
 	template = document.querySelector("div." + viewMode.value);
 	items.forEach(displayPlaylistItem);
-	totalDuration.innerText = items.length + " tracks.";
+	totalDuration.innerText = plural(items?.filter(i => i.file).length, " Track");
 	if(totalDuration) {
 		var total = getTotalDuration(items);
-		totalDuration.innerText += total ?  " Total: " + formatTime(total) : "";
+		totalDuration.innerText += total ?  " | " + formatTime(total) : "";
 	}
 }
 
