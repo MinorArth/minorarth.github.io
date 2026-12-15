@@ -678,80 +678,6 @@ var items = [
 		"title": "Wouldn't It Be Nice On Melancholy Hill ?",
 		"image": "531782907_2018216194_2055989994.jpg"
 	},
-/*
-	{
-		"id": 76003,
-		"file": "407584130_1151349611_2091194948.mp3",
-		"producer": "Minor Arth",
-		"published": "2025-05-19T16:58:04+00:00",
-		"artists": "Gorillaz & Prince",
-		"title": "Don't Get Lost in Automatic Heaven | Steff St Moore | Demon Détournement",
-		"image": "2089983526_633888633_290783914.jpg"
-	},
-	{
-		"id": 76002,
-		"file": "838911111_710089901_1526681702.mp3",
-		"producer": "Minor Arth",
-		"published": "2025-05-19T16:51:27+00:00",
-		"artists": "Gorillaz & Will Downing",
-		"title": "Michelle Mañana | Steff St Moore | Demon Détournement",
-		"image": "1232617506_770873379_1190237071.jpg"
-	},
-	{
-		"id": 76000,
-		"file": "532653678_1260639085_175463844.mp3",
-		"producer": "Minor Arth",
-		"published": "2025-05-19T16:32:38+00:00",
-		"artists": "Gorillaz & Soul II Soul",
-		"title": "Back To Life | Dirty Harry mix | Steff St Moore | Demon Détournement",
-		"image": "35792348_1366470992_2082775320.jpg"
-	},
-	{
-		"id": 75999,
-		"file": "1578808518_1543641697_600077172.mp3",
-		"producer": "Minor Arth",
-		"published": "2025-05-19T16:30:58+00:00",
-		"artists": "Gorillaz & Lady Gaga",
-		"title": "O Green Telephone World | Steff St Moore mashup | Demon Détournement",
-		"image": "282541521_1734546347_1329224002.jpg"
-	},
-	{
-		"id": 75998,
-		"file": "437153311_54832013_1015990628.mp3",
-		"producer": "Minor Arth",
-		"published": "2025-05-19T16:27:14+00:00",
-		"artists": "Gorillaz & Michael Jackson",
-		"title": "Feel Good Off The Wall | Steff St Moore | Demon Détournement",
-		"image": "400154192_366741847_406203135.jpg"
-	},
-	{
-		"id": 75994,
-		"file": "283624304_1074333323_650043499.mp3",
-		"producer": "Minor Arth",
-		"published": "2025-05-19T15:47:20+00:00",
-		"artists": "Gorillaz & Amy Winehouse",
-		"title": "Dare To Go Back To Black | Steff St Moore | Demon Détournement",
-		"image": "106868946_1735644776_948004487.jpg"
-	},
-	{
-		"id": 75972,
-		"file": "601653896_946261058_1321463132.mp3",
-		"producer": "Minor Arth",
-		"published": "2025-05-19T03:47:37+00:00",
-		"artists": "Gorillaz & D'Angelo",
-		"title": "MF Has Come | Steff St Moore | Demon Détournement",
-		"image": "1337728151_2064805926_1038366346.jpg"
-	},
-	{
-		"id": 75971,
-		"file": "1107648121_1391566854_1746042303.mp3",
-		"producer": "Minor Arth",
-		"published": "2025-05-19T03:44:31+00:00",
-		"artists": "Gorillaz & Bruce Springsteen",
-		"title": "Born To Run In The White Light | Steff St Moore | Demon Detournement",
-		"image": "1888850673_572884127_64782394.jpg"
-	},
-*/
 	{
 		"id": 75830,
 		"file": "385348153_1920679167_736910152.mp3",
@@ -793,7 +719,7 @@ var items = [
 		"file": "1534171093_2106807373_1841257097.mp3",
 		"producer": "Minor Arth",
 		"published": "2025-04-17T06:33:08+00:00",
-		"artists": "Gorillaz & The Cure",
+		"artists": "Gorillaz / The Cure",
 		"title": "Lovesong Del Mañana | Demon Détournement",
 		"image": "1964401632_1763487520_923805718.jpg"
 	},
@@ -1594,7 +1520,7 @@ var items = [
 		"file": "1170927091_1376668960_1163373605.mp3",
 		"producer": "Minor Arth",
 		"published": "2023-03-20T19:18:52+00:00",
-		"artists": "Everything But The XX Girl",
+		"artists": "The XX / Everything But The Girl",
 		"title": "Missing Sunset",
 		"image": "750100773_1593279925_1303814443.jpg"
 	},
@@ -1720,7 +1646,7 @@ var items = [
 		"file": "897657808_166821369_1614267601.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-11-21T18:49:34+00:00",
-		"artists": "New Order & Chromatics",
+		"artists": "New Order / Chromatics",
 		"title": "Kill For Love In The Age Of Consent",
 		"image": "1479035046_1014424457_1434784546.jpg"
 	},
@@ -1729,7 +1655,7 @@ var items = [
 		"file": "1449664122_1907649230_1922992677.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-11-17T07:43:50+00:00",
-		"artists": "Dogzilla & Depeche Mode",
+		"artists": "Dogzilla / Depeche Mode",
 		"title": "Alone Again Without You",
 		"image": "1827247551_970028026_624848226.jpg"
 	},
@@ -1738,7 +1664,7 @@ var items = [
 		"file": "559079241_192255882_1892597048.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-10-31T19:20:39+00:00",
-		"artists": "Marjo & Black Devil Disco Club",
+		"artists": "Marjo / Black Devil Disco Club",
 		"title": "Amie Provocante | Anniversaire Marjo",
 		"image": "1153938768_867803930_2134834898.jpg"
 	},
@@ -1765,7 +1691,7 @@ var items = [
 		"file": "905552972_713420734_614116627.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-10-14T16:02:55+00:00",
-		"artists": "Tomcraft & Julee Cruise",
+		"artists": "Tomcraft / Julee Cruise",
 		"title": "Into The Night Light | Twin mix | Halloween 2022",
 		"image": "1035664264_1515839882_1206398909.jpg"
 	},
@@ -1783,7 +1709,7 @@ var items = [
 		"file": "1490358168_1630461828_1177745203.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-09-30T17:15:22+00:00",
-		"artists": "Radiohead & The Districts",
+		"artists": "Radiohead / The Districts",
 		"title": "Everything Regrets Its Right Place",
 		"image": "731721202_1612277415_29434267.jpg"
 	},
@@ -1819,8 +1745,8 @@ var items = [
 		"file": "1635919363_1391784388_1274229971.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-09-02T03:00:14+00:00",
-		"artists": "Muse / Lizzo",
-		"title": "About Damn Time To Panic | MUZZO",
+		"artists": "Muse / Lizzo / MUZZO",
+		"title": "About Damn Time To Panic",
 		"image": "299804314_2063381995_127778559.jpg"
 	},
 	{
@@ -1864,8 +1790,8 @@ var items = [
 		"file": "265535725_945774495_1853965290.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-06-27T16:46:52+00:00",
-		"artists": "Joy In Red",
-		"title": "Shadowplay Was A Bad Idea | Joy Division & Girl In Red",
+		"artists": "Joy Division / Girl In Red / Joy In Red",
+		"title": "Shadowplay Was A Bad Idea",
 		"image": "256585341_1408944330_1671547054.jpg"
 	},
 	{
@@ -1891,7 +1817,7 @@ var items = [
 		"file": "1619475406_207801790_1561721731.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-06-10T07:02:18+00:00",
-		"artists": "Kate Bush & Lazerhawk",
+		"artists": "Kate Bush / Lazerhawk",
 		"title": "Distress Signal On That Hill",
 		"image": "48833587_905914335_967296596.jpg"
 	},
@@ -1900,7 +1826,7 @@ var items = [
 		"file": "1412695608_1622796642_447282899.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-06-08T07:25:51+00:00",
-		"artists": "Kate Bush & Mike Oldfield",
+		"artists": "Kate Bush / Mike Oldfield",
 		"title": "Running Up That North Star",
 		"image": "2135287655_1009602573_1694529490.jpg"
 	},
@@ -1909,7 +1835,7 @@ var items = [
 		"file": "597802664_707099324_1022394113.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-06-02T19:06:00+00:00",
-		"artists": "New Order & Leonard Cohen",
+		"artists": "New Order / Leonard Cohen",
 		"title": "Elegia for the Man with a Hallelujah",
 		"image": "1243210496_371056276_1027844060.jpg"
 	},
@@ -1918,7 +1844,7 @@ var items = [
 		"file": "1717068136_45458629_426021800.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-06-02T19:02:15+00:00",
-		"artists": "New Order & Jeff Buckley",
+		"artists": "New Order / Jeff Buckley",
 		"title": "Elegia for the Man with a Hallelujah",
 		"image": "1689113036_1938319037_1090797390.jpg"
 	},
@@ -1945,7 +1871,7 @@ var items = [
 		"file": "1901799122_641403539_573241316.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-05-23T06:08:41+00:00",
-		"artists": "New Order & Sophie Ellis-Bextor",
+		"artists": "New Order / Sophie Ellis-Bextor",
 		"title": "As If Faith Was True | Mufti edit | AudioBoots cover mashups album",
 		"image": "652255470_772308940_1666306162.jpg"
 	},
@@ -1954,7 +1880,7 @@ var items = [
 		"file": "1804802820_300716893_1278422992.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-05-18T18:37:28+00:00",
-		"artists": "Gorillaz & The Do",
+		"artists": "Gorillaz / The Do",
 		"title": "Kids With Guns On Their Shoulders",
 		"image": "1101600423_461442029_638406407.jpg"
 	},
@@ -1963,7 +1889,7 @@ var items = [
 		"file": "1344756037_42129809_1523962345.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-05-18T18:30:26+00:00",
-		"artists": "Gorillaz & Archive",
+		"artists": "Gorillaz / Archive",
 		"title": "Kids With Fear There & Everywhere",
 		"image": "1281960739_810065411_1295556142.jpg"
 	},
@@ -1990,7 +1916,7 @@ var items = [
 		"file": "1528979317_647567027_1189399584.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-04-21T05:43:40+00:00",
-		"artists": "Le Tigre & Wet Leg",
+		"artists": "Le Tigre / Wet Leg",
 		"title": "Wet Deceptacon Dream",
 		"image": "906806569_243302690_666385511.jpg"
 	},
@@ -1999,7 +1925,7 @@ var items = [
 		"file": "877849905_25293063_1779185731.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-04-18T03:03:54+00:00",
-		"artists": "Joy Division & Alain Bashung",
+		"artists": "Joy Division / Alain Bashung",
 		"title": "Exercice 1: Freine | Mashung remix",
 		"image": "1042880507_550343536_1486875531.jpg"
 	},
@@ -2026,7 +1952,7 @@ var items = [
 		"file": "64565113_740566950_343228787.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-03-14T06:53:11+00:00",
-		"artists": "John Lennon & Massive Attack Ono Band",
+		"artists": "Massive Attack / John Lennon / Plastic Ono Band",
 		"title": "Teardrop, Give Peace A Chance",
 		"image": "1196943988_1107264883_2132593004.jpg"
 	},
@@ -2054,7 +1980,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-02-14T07:35:46+00:00",
 		"artists": "Depeche Mode / Sébastien Tellier",
-		"title": "Little 15 | Amour & Violence mix | DM vol. 1",
+		"title": "Little 15 | Amour & Violence mix",
 		"image": "301411327_792073574_746777260.jpg",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume3?tellier" }
 	},
@@ -2072,7 +1998,7 @@ var items = [
 		"file": "1696782064_1487984656_949013827.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-02-02T17:04:30+00:00",
-		"artists": "Gorillaz & Maxime Le Forestier",
+		"artists": "Gorillaz / Maxime Le Forestier",
 		"title": "Né Désolé | Face B",
 		"image": "1175633543_30694891_1242462639.jpg"
 	},
@@ -2081,7 +2007,7 @@ var items = [
 		"file": "1270746264_662791344_1196707314.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-02-01T03:26:21+00:00",
-		"artists": "Gorillaz & Maxime Le Forestier",
+		"artists": "Gorillaz / Maxime Le Forestier",
 		"title": "Désolé Quelque Part | Face A",
 		"image": "938603037_2088492973_3372160.jpg"
 	},
@@ -2099,8 +2025,8 @@ var items = [
 		"file": "1918588891_504763307_1053752852.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-01-20T21:43:41+00:00",
-		"artists": "Gorillaz & The Doors",
-		"title": "Doorillaz",
+		"artists": "Gorillaz / The Doors / Doorillaz",
+		"title": "My Fire Comes Today",
 		"image": "1829069803_360256226_1046587998.jpg"
 	},
 	{
@@ -2127,7 +2053,7 @@ var items = [
 		"file": "1856109719_1220381668_1616747896.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-11-29T07:08:39+00:00",
-		"artists": "Neon & Joy Division",
+		"artists": "Neon / Joy Division",
 		"title": "Love Will Tear Sky Diver Apart",
 		"image": "1558729359_385251295_768655383.jpg"
 	},
@@ -2136,7 +2062,7 @@ var items = [
 		"file": "1056111130_651511848_1457512428.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-11-21T19:19:09+00:00",
-		"artists": "Wejdene & The Supremes",
+		"artists": "Wejdene / The Supremes",
 		"title": "Je t'aime de ouf | Supreme remix",
 		"image": "379055984_1876365602_981125673.jpg"
 	},
@@ -2145,7 +2071,7 @@ var items = [
 		"file": "1905163439_1968940408_1916496748.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-11-16T07:35:44+00:00",
-		"artists": "Joy Division & Alain Bashung",
+		"artists": "Joy Division / Alain Bashung",
 		"title": "Fantaisie Passover | Mashung remix",
 		"image": "370683841_1549311046_115728844.jpg"
 	},
@@ -2172,7 +2098,7 @@ var items = [
 		"file": "763428443_1749002611_912591666.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-10-15T19:09:32+00:00",
-		"artists": "Joy Division & The Temptations",
+		"artists": "Joy Division / The Temptations",
 		"title": "Papa Was A Dead Soul | Halloween 2021",
 		"image": "155295206_1093521939_1001009311.jpg"
 	},
@@ -2181,7 +2107,7 @@ var items = [
 		"file": "1609638270_439990521_29611161.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-10-04T06:51:47+00:00",
-		"artists": "Depeche Mode & Massive Attack",
+		"artists": "Depeche Mode / Massive Attack",
 		"title": "Home Protection",
 		"image": "1154157856_346636675_1320764892.jpg"
 	},
@@ -2199,7 +2125,7 @@ var items = [
 		"file": "1576714134_476251823_1043648648.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-09-13T05:49:24+00:00",
-		"artists": "Archive & Joy Division",
+		"artists": "Archive / Joy Division",
 		"title": "Numb Isolation",
 		"image": "1123772915_1786734426_1030182623.jpg"
 	},
@@ -2208,7 +2134,7 @@ var items = [
 		"file": "361146609_1433645348_1642938968.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-09-02T20:07:11+00:00",
-		"artists": "Bee Gees & Lionel Leroy",
+		"artists": "Bee Gees / Lionel Leroy",
 		"title": "Ulysse 31 Is Stayin' Alive",
 		"image": "1256471961_1484275392_895951501.jpg"
 	},
@@ -2217,7 +2143,7 @@ var items = [
 		"file": "1368789499_706841955_2101582811.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-08-25T18:06:21+00:00",
-		"artists": "Everything But The Gorillaz",
+		"artists": "Gorillaz / Everything But The Girl",
 		"title": "Zurich Missing Wrong Lake",
 		"image": "51395357_618332872_251622681.jpg"
 	},
@@ -2226,7 +2152,7 @@ var items = [
 		"file": "2020078869_835874201_887153314.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-08-21T21:22:47+00:00",
-		"artists": "Everything But Antoni Maiovvi",
+		"artists": "Antoni Maiovvi / Everything But The Girl",
 		"title": "Missing From The Sky",
 		"image": "1588068357_262242836_845969269.jpg"
 	},
@@ -2244,7 +2170,7 @@ var items = [
 		"file": "1795830328_481437784_1647439078.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-07-20T08:56:54+00:00",
-		"artists": "Phoenix & Joy Division",
+		"artists": "Phoenix / Joy Division",
 		"title": "Disorder | 1901 remix",
 		"image": "1945778459_599925513_423768102.jpg"
 	},
@@ -2273,7 +2199,7 @@ var items = [
 		"file": "1952788343_1252032023_385533979.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-06-03T22:17:18+00:00",
-		"artists": "The Doors & Simple Minds",
+		"artists": "The Doors / Simple Minds",
 		"title": "Don't You Forget About Me Two Times",
 		"image": "188675859_1422273051_2037829216.jpg"
 	},
@@ -2282,7 +2208,7 @@ var items = [
 		"file": "1812169889_1444601210_684444154.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-05-11T04:35:06+00:00",
-		"artists": "New Order & David Bowie",
+		"artists": "New Order / David Bowie",
 		"title": "Doubts Even In America",
 		"image": "1580021039_1097068330_1769703466.jpg",
 		"links": { "Bowie": SITE_URL + "/bowie" }
@@ -2301,7 +2227,7 @@ var items = [
 		"file": "1825493367_1644534042_1826265896.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-03-30T01:11:16+00:00",
-		"artists": "R.E.M. & Curses",
+		"artists": "R.E.M. / Curses",
 		"title": "Puttanesca Religion",
 		"image": "856725435_1963062682_81951368.jpg"
 	},
@@ -2348,7 +2274,7 @@ var items = [
 		"file": "1832084672_1414488712_1344389259.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-01-26T22:59:59+00:00",
-		"artists": "Joy Division & Philip Glass",
+		"artists": "Joy Division / Philip Glass",
 		"title": "Koyaanisqatsi Dawn Fades",
 		"image": "799248984_183159057_208220589.jpg"
 	},
