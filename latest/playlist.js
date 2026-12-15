@@ -60,6 +60,7 @@ var items = [
 		"published": "2026-11-25T06:43:22+00:00",
 		"artists": "Angine De Poitrine / Deadmau5 / Nine Inch Nails",
 		"title": "Head Like Fabienk",
+		video: "https://youtu.be/KjF7lSf4z4Y",
 		"image": "1776097760_1594834380_1481839478.jpg"
 	},
 	{
@@ -585,7 +586,8 @@ var items = [
 		"title": "Wednesday's Dressed In Black",
 		"tags": "DM vol. 2 | AudioBoots Halloween 2025",
 		"image": "1390975516_249410697_761824185.jpg",
-		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?elfman", "AudioBoots Halloween 2025": SITE_URL + "/ah2025?elfman" }
+		"video": "https://youtu.be/1m3Xct6_BEM",
+		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?elfman", "Halloween 2025": SITE_URL + "/ah2025?elfman" }
 	},
 	{
 		"id": 81679,
@@ -596,7 +598,8 @@ var items = [
 		"title": "As Alive As The Dead Of Night",
 		"tags": "DM vol. 3 | AudioBoots Halloween 2025",
 		"image": "444395565_332140054_1712611197.jpg",
-		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?alive", "AudioBoots Halloween 2025": SITE_URL + "/ah2025?alive" }
+		"video": "https://youtu.be/R_7aqIwfIqM",
+		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?alive", "Halloween 2025": SITE_URL + "/ah2025?alive" }
 	},
 	{
 		"id": 80741,
@@ -938,7 +941,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-10-16T05:29:57+00:00",
 		"artists": "The Cure / Black Devil Disco Club",
-		"title": "Killing The Devil In Us | AudioBoots Halloween 2024",
+		"title": "Killing The Devil In Us | Halloween 2024",
 		"image": "1208766998_222712329_154311894.jpg"
 	},
 	{
@@ -1319,7 +1322,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-10-13T16:00:21+00:00",
 		"artists": "Michael Jackson / Supertramp",
-		"title": "ThrillerBall | 40th anniversary | AudioBoots Halloween 2023",
+		"title": "ThrillerBall | 40th anniversary | Halloween 2023",
 		"image": "1698049665_1581912565_1756820510.jpg"
 	},
 	{
