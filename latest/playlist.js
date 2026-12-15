@@ -12,7 +12,6 @@ const AUDIO_PATH = "https://remix.audio/uploads/tracks/";
 const IMAGE_PATH = "https://remix.audio/uploads/media/";
 const AUDIO_TYPE = ".mp3";
 const IMAGE_TYPE = ".jpg";
-//const PLAYER_IMAGE = "https://remix.audio/uploads/media/1170299058_655743859_1059535128.jpg";
 
 const links = {
 	"<<": "..",
@@ -694,7 +693,7 @@ var items = [
 		"file": "744331561_316944012_1704301136.mp3",
 		"producer": "Minor Arth",
 		"published": "2025-06-18T05:51:38+00:00",
-		"artists": "Gorillaz / The Plastic Beach Boys",
+		"artists": "Gorillaz / The Beach Boys",
 		"title": "Wouldn't It Be Nice On Melancholy Hill ?",
 		"image": "531782907_2018216194_2055989994.jpg"
 	},
@@ -704,9 +703,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-05-15T18:56:02+00:00",
 		"artists": "Gorillaz / Depeche Mode",
-		"title": "Feel Good Dream | Minor Arth vs DoM",
+		"title": "Feel Good Dream",
 		"image": "239972798_1034212374_937146537.jpg",
-		"links": { "Demon Détournement": SITE_URL + "/demondetournement" }
+		"links": { "DoM version": "https://remix.audio/track/65742", "Demon Détournement": SITE_URL + "/demondetournement" }
 	},
 	{
 		"id": 75177,
@@ -938,7 +937,7 @@ var items = [
 		"file": "590229234_1899856760_1343573535.mp3",
 		"producer": "Minor Arth",
 		"published": "2024-10-16T05:29:57+00:00",
-		"artists": "Black Devil Disco Cure",
+		"artists": "The Cure / Black Devil Disco Club",
 		"title": "Killing The Devil In Us | AudioBoots Halloween 2024",
 		"image": "1208766998_222712329_154311894.jpg"
 	},
@@ -1822,7 +1821,7 @@ var items = [
 		"file": "1982485505_2101615175_842415416.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-07-09T01:23:58+00:00",
-		"artists": "The Sisters Of Grace Jokes",
+		"artists": "Killing Joke / Grace Jones / The Sisters Of Mercy",
 		"title": "Love Is More A Drug Like Blood | AudioBoots cover mashups",
 		"image": "852978860_487611578_1195809628.jpg"
 	},
@@ -2133,7 +2132,7 @@ var items = [
 		"file": "1412828874_1695785150_47229392.mp3",
 		"producer": "Minor Arth",
 		"published": "2021-11-08T17:30:39+00:00",
-		"artists": "Happy Oasis Mondays",
+		"artists": "Oasis / Happy Mondays",
 		"title": "Kinky Supersonic Afro | Madchester United remix",
 		"image": "1436690933_1585912070_1702457636.jpg"
 	},
@@ -2389,7 +2388,6 @@ var items = [
 		"title": "Do I Feel Loved ?",
 		"image": "26727816_283974419_476104589.jpg",
 		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?U2" }
-
 	},
 	{
 		"id": 18311,
@@ -2443,7 +2441,9 @@ var items = [
 
 const PLAYER_IMAGE = IMAGE_PATH + items[0].image;
 
+items.forEach(i => i.year = getYear(i));
+
 loadPlaylist();
-makeFilters(getYear);
-// makeFilters("artists");
-filterPlaylist(new Date().getFullYear(), getYear);
+makeFilters("year");
+makeFilters("artists");
+filterPlaylist(new Date().getFullYear(), "year");
