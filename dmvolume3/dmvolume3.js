@@ -38,6 +38,8 @@ var items = {
 			"artists": "Babylon Zoo / Depeche Mode"
 		},
 		{
+			"id": 100351,
+			"file": "1209029008_1004511086_547696630.mp3",
 			"localFile": "Fatboy Slim - Depeche Mode - John The Revelator Is Here Right Now",
 			"sources": [
 				"Fatboy Slim - Right Here Right Now | Redanka mix | 1998",
