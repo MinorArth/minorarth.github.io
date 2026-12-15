@@ -12,7 +12,7 @@ const AUDIO_PATH = "https://remix.audio/uploads/tracks/";
 const IMAGE_PATH = "./artwork/";
 const AUDIO_TYPE = ".mp3";
 const IMAGE_TYPE = ".jpg";
-const PLAYER_IMAGE = "./artwork/dmmashups-volume3.jpg";
+const PLAYER_IMAGE = getMeta("og_image");
 
 const links = {
 	"<<": SITE_URL,
@@ -136,7 +136,7 @@ var items = {
 			],
 			"title": "The Sea Of Sin Is Mine",
 			"artists": "David Guetta / Depeche Mode",
-			"links": { "Serenissima Of Sin": SITE_URL + "/dmvolume2?sin" }
+			"links": { "Summer Booty 2026": "../sb2026?sin", "Serenissima Of Sin": SITE_URL + "/dmvolume2?sin" }
 		},
 		{
 			"localFile": "Depeche Mode - Massive Attack - I Am Your Teardrop",
