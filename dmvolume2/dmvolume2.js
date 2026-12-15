@@ -254,7 +254,8 @@ var items = {
 				"Depeche Mode - Sea Of Sin | 1990"
 			],
 			"title": "Serenissima Of Sin",
-			"artists": "DNA / Depeche Mode"
+			"artists": "DNA / Depeche Mode",
+			"links": { "The Sea Of Sin Is Mine": "../dmvolume3?sin" }
 		},
 		{
 			"id": 83898,
