@@ -138,7 +138,7 @@ var items = {
 			],
 			"title": "The Sea Of Sin Is Mine",
 			"artists": "David Guetta / Depeche Mode",
-			"links": { "Summer Booty 2026": "../sb2026?sin", "Serenissima Of Sin": SITE_URL + "/dmvolume2?sin" }
+			"links": { "Summer Booty 2026": SITE_URL + "/sb2026?sin", "Serenissima Of Sin": SITE_URL + "/dmvolume2?sin" }
 		},
 		{
 			"localFile": "Depeche Mode - Massive Attack - I Am Your Teardrop",
