@@ -125,8 +125,7 @@ var items = {
 			],
 			"title": "Josephine, I Send You All My Free Love",
 			"artists": "Chris Rea / Depeche Mode",
-			"links": { "Osez Joséphine": "https://remix.audio/track/90382" }
-
+			"links": { "Download": links.Mega, "Osez Joséphine": "https://remix.audio/track/90382" }
 		},
 		{
 			"id": 94393,
