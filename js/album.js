@@ -2,8 +2,8 @@ const metas = Array.from(document.getElementsByTagName('meta'));
 var meta = {};
 const audioPlayer = document.querySelector("audio#audioPlayer");
 const hiddenPlayer = document.querySelector("audio#hiddenPlayer");
-const playlistLinks = document.querySelector("#playlist-links");
-const playlists = document.querySelectorAll("p.playlist-text");
+var playlistLinks = document.querySelector("#playlist-links");
+var playlists = document.querySelectorAll("p.playlist-text");
 var playlist = document.querySelector("p.playlist-text");
 var playlistName = "all";
 var imageList = document.querySelector("p.images");
@@ -48,6 +48,9 @@ const getQueryString = () => substringBefore( substringAfter(document.location.h
 const getHash = () => substringAfter(document.location.hash, "#");
 const getFieldValue = (obj, field) => isFunction(field) ? field(obj) : isNotEmpty(field) ? obj[field] : obj;
 const getYear = i => i.published?.substring(0,4);
+
+String.equals   = (a,b) => (a ?? "").toString().toLowerCase() == (b ?? "").toString().toLowerCase();
+String.includes = (a,b) => (a ?? "").toString().toLowerCase().includes((b ?? "").toString().toLowerCase());
 
 function loadPlaylist()
 {
@@ -140,12 +143,11 @@ function loadPlaylist()
 		playerImage.onclick = togglePlay;
 	}
 
-	var startItem = decodeURI(getQueryString() || getHash()).trim().toLowerCase();
+	window.startItem = decodeURI(getQueryString() || getHash()).trim().toLowerCase();
 	if(startItem) {
 		var item = items?.find(i => i.n == startItem || i.title?.toLowerCase().includes(startItem) || i.artists?.toLowerCase().includes(startItem));
-		if(item)
-			playFile(item, true);
-			refreshList();
+		if(item) playFile(item, true);
+		refreshList();
 	}
 }
 
@@ -184,15 +186,27 @@ function setPlaylist(index) {
 
 function makeFilters(field)
 {
-	var values = distinctSplit(allPlaylists.all, field).sort();
-	if(values.length > 1)
-		values.forEach(v => makePlaylistLink(v, () => filterPlaylist(v, field) ));
+	var counts = countBySplit(items, field);
+	var keys = Object.keys(counts).filter(k => counts[k] > 1).sort(); // (a,b) => counts[b] > counts[a] ? 1 : counts[b] < counts[a] ? -1 : 0);
+	if(keys.length == 1) return;
+
+	if(!window.filters) filters = {};
+	filters[field] = keys;
+
+	keys.forEach(k => {
+		let linkText = `${k} [${counts[k]}]`;
+		makePlaylistLink(linkText, evt => filterPlaylist(k, field, evt.target) );
+	});
 }
 
-function filterPlaylist(value, field) {
+function filterPlaylist(value, field, element) {
+	removeClass(window.selectedFilter, "active");
+	addClass(element, "active");
+	if(element) window.selectedFilter = element;
+
 	items = allPlaylists.all?.filter(i => {
 		var v = getFieldValue(i, field);
-		return v == value || isString(v) && v.includes(value);
+		return String.includes(v, value);
 	});
 	refreshList();
 }
@@ -221,6 +235,16 @@ function hideBrokenImage(img) {
 		if(PLAYER_IMAGE)
 			setImage(img, PLAYER_IMAGE);
 	}
+}
+
+function addClass(el, cls) {
+	if(el?.classList)
+		el.classList.add(cls);
+}
+
+function removeClass(el, cls) {
+	if(el?.classList)
+		el.classList.remove(cls);
 }
 
 function shuffle() {
@@ -255,7 +279,23 @@ function distinct(arr, field)
 	var obj = {};
 	values.forEach(v => obj[v] = v);
 	return Object.keys(obj);
-//	return Array.from(new Set(values));
+}
+
+function countBySplit(arr, field) 
+{
+		var values = arr.map(i => getFieldValue(i, field)?.split(/\/|&/).map(i => i && i.trim()) ); //.filter(p => p && !p.includes("&")).sort();
+		var result = [];
+		values.forEach(p => p && (result = result.concat(...p)));
+		return countBy(result);
+}
+
+function countBy(arr, field)
+{
+	if(isEmpty(arr)) return [];
+	var values = arr.filter(i => getFieldValue(i, field)).map(i => getFieldValue(i, field));
+	var obj = {};
+	values.forEach(v => obj[v] = obj[v] ? obj[v] + 1 : 1);
+	return obj;
 }
 
 function plural(nb, word, pluralWord, none)
