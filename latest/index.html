@@ -22,7 +22,7 @@
 		}
 
 		p.sources { color: #DDD; }
-
+		a :active { color: yellow;} 
 		div.playlist-template {
 			background-color: rgba(200, 200, 200, .4);
 		}
@@ -69,12 +69,11 @@
 		<button onclick="reverse()" title="Reverse playlist">Reverse</button>
 		<button onclick="reorder()" title="Reset playlist order">Reset</button>
 		<br/><br/>
-		<div id="playlist-links" class="no-print no-mobile" style="max-width: 380px"></div>
 	</div>
 </div>
 
 <div class="column">
-	<h4 id="playlist-links0" class="no-print"></h4>
+	<h4 id="playlist-links" class="no-print playlist-links"></h4>
 	<div class="repeater align-left"></div>
 </div>
 <br/><br/>
