@@ -194,7 +194,7 @@ function makeFilters(field)
 	filters[field] = keys;
 
 	keys.forEach(k => {
-		let linkText = `${k} [${counts[k]}]`;
+		let linkText = `${k} (${counts[k]})`;
 		makePlaylistLink(linkText, evt => filterPlaylist(k, field, evt.target) );
 	});
 }
