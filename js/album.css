@@ -9,7 +9,6 @@
 	h1 { margin-bottom: 8px; }
 	a, .number, .duration { color: #e7d1ac; }
 	.padding-tr {padding-top: 4px; padding-right: 4px;}
-	a:active { color: white; }
 	.sources { color: #DDD; font-size: 10pt; }
 
 	div.playlist-template {
@@ -25,7 +24,7 @@
 		background-color: #222;
 	}
 
-	div.playlist-template.active, div.active {
+	div.playlist-template.active, div.active, a.active {
 		background-color: #0A5;
 	}
 
@@ -48,9 +47,12 @@ body {
 img.player-image[src] { max-width: 720px; border: solid 8px white;  }
 div.toolbar audio {	width: 600px; height: 24px; }
 
-.logo-container, a.link-template, a.play-link-template { margin-right: 1em; }
+.logo-container, a.link-template, a.play-link-template { margin-right: 2em; }
 
-a.play-link-template { display: inline-block; white-space: nowrap; }
+a.play-link-template {
+	display: inline-block;
+	white-space: nowrap; 
+}
 
 div.repeater {
 	max-width: 1380px;
