@@ -171,6 +171,7 @@ a.logo img, a.site-logo img {
 	img.player-image[src] { max-width: 600px;   border: solid 6px white;  }
 	div.toolbar audio {	width: 480px; }
 	div.repeater { 	max-width: 1000px;	}
+	.playlist-links { max-width: 1000px; }
 }
 
 @media only screen and (max-width: 1600px)
@@ -178,11 +179,13 @@ a.logo img, a.site-logo img {
 	img.player-image[src] { max-width: 360px;   border: solid 4px white;  }
 	div.toolbar audio {	width: 300px; }
 	div.repeater { 	max-width: 1000px;	}
+	.playlist-links { max-width: 1000px; }
 }
 
 @media only screen and (max-width: 1400px)
 {
 	div.repeater { 	max-width: 600px; }
+	.playlist-links { max-width: 600px; }
 }
 
 /* Mobile */
