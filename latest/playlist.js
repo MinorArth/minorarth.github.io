@@ -1623,7 +1623,7 @@ var items = [
 		"file": "1057170295_38601226_1217614601.mp3",
 		"producer": "Minor Arth",
 		"published": "2023-01-24T07:27:11+00:00",
-		"artists": "Everything But The Girl / Faithless / Ultraísta / Four Tet",
+		"artists": "Everything But The Girl / Faithless / Ultraista / Four Tet",
 		"title": "God Is A DJ With Nothing Left To Lose",
 		"image": "1430195678_1400801554_67210765.jpg"
 	},
@@ -2447,6 +2447,15 @@ const PLAYER_IMAGE = IMAGE_PATH + items[0].image;
 items.forEach(i => i.year = getYear(i));
 
 loadPlaylist();
+makePlaylistLink("all",  () => setPlaylist("all")); 
 makeFilters("year");
+playlistLinks.append(document.createElement("br"));
 makeFilters("artists");
-filterPlaylist(new Date().getFullYear(), "year");
+
+if(isEmpty(window.startItem) || String.includes(window.startItem, "="))
+{
+	var filterField = substringBefore(window.startItem, "=") || "year";
+	var filterValue = substringAfter(window.startItem, "=") || new Date().getFullYear();
+	filterPlaylist(filterValue, filterField);
+	playFile(0, true);
+}
