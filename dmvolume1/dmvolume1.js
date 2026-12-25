@@ -241,7 +241,7 @@ var items = [
 			"The Beatles - Things We Said Today | 1963",
 			"Depeche Mode - The Things You Said | 1987"
 		],
-		"links": { "The Things We Said Today": "../mashmaker4/?beatles", "Peace Across The Universe": "../dmvolume1/?beatles" },
+		"links": { "The Things We Said Today": "../mashmaker4/?beatles", "Peace Across The Universe": "../dmvolume3/?beatles" },
 		"video": "https://youtu.be/Nq3D8LNCNm0",
 		"image": "893997111_672924943_400995054.jpg"
 	},
