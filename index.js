@@ -124,7 +124,7 @@ var items = [
 		title: "Mashups To Knock Your Teeth Out! The Sequel",
 		description: "The raw energy of punk rock, the gritty vibes of grunge, and the powerful riffs of metal in 43 brand-new tracks by 10 producers",
 		producer: "AudioBoots",
-		image: "https://audioboots.org/Albums/M2KYTO2/assets/album_cover.jpg",
+		image: "https://audioboots.org/Albums/M2KYTO2/cover.jpg",
 		release: "March 2025",
 		nbTracks: 43
 	},
