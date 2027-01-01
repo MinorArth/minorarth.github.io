@@ -17,7 +17,7 @@ const links = {
 	"<<": "..",
 	"remix.audio": "https://remix.audio/profile/minorarth",
 	"YouTube": "https://www.youtube.com/@MinorArth",
-	"Facebook": "https://www.facebook.com/bootoftheday"
+	"Facebook": "https://www.facebook.com/MinorArthMashup"
 };
 
 var items = [
@@ -774,8 +774,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-04-08T18:05:45+00:00",
 		"artists": "Ariel Pink / Joy Division",
-		"title": "The Digital Interzone Is A Lie | Mashups To Knock Your Teeth Out!",
-		"image": "257642114_1807326955_1834772419.jpg"
+		"title": "The Digital Interzone Is A Lie",
+		"image": "257642114_1807326955_1834772419.jpg",
+		"links": {"Mashups To Knock Your Teeth Out 2!": SITE_URL + "/m2kyto2?digital" }
 	},
 	{
 		"id": 74178,
@@ -793,8 +794,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-03-30T07:21:47+00:00",
 		"artists": "David Bowie / The Vibrators",
-		"title": "Suffragette In Moscow | Mashups To Knock Your Teeth Out!",
-		"image": "1675909593_1650552207_765610049.jpg"
+		"title": "Suffragette In Moscow",
+		"image": "1675909593_1650552207_765610049.jpg",
+		"links": {"Mashups To Knock Your Teeth Out 2!": SITE_URL + "/m2kyto2?bowie" }
 	},
 	{
 		"id": 73214,
@@ -877,8 +879,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2025-01-08T06:22:55+00:00",
 		"artists": "Staind / New Order",
-		"title": "It's Been Like Crystal | The Mashmaker volume 3",
-		"image": "1970601236_52168390_1029263857.jpg"
+		"title": "It's Been Like Crystal",
+		"image": "1970601236_52168390_1029263857.jpg",
+		"links": { "Mashmaker 3": SITE_URL + "/mashmaker3?crystal" }
 	},
 	{
 		"id": 69997,
@@ -886,7 +889,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-12-29T08:16:57+00:00",
 		"artists": "The Beatles / Depeche Mode",
-		"title": "The Things You Said Today | A-side",
+		"title": "The Things You Said Today",
 		"image": "893997111_672924943_400995054.jpg",
 		"video": "https://youtu.be/Nq3D8LNCNm0",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?things" }
@@ -897,7 +900,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-12-18T18:15:01+00:00",
 		"artists": "Depeche Mode / The Beatles",
-		"title": "The Things We Said Today | B-side",
+		"title": "The Things We Said Today",
 		"image": "92876396_71318353_1684204332.jpg",
 		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4?things" }
 	},
@@ -936,7 +939,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-11-11T17:26:38+00:00",
 		"artists": "David Bowie / The Cure",
-		"title": "Are We Alone Now ? | B-side",
+		"title": "Are We Alone Now ?",
 		"image": "314914331_1500557708_1570668891.jpg"
 	},
 	{
@@ -945,7 +948,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-11-08T18:19:27+00:00",
 		"artists": "The Cure / David Bowie",
-		"title": "Where Are We Alone ? | A-side",
+		"title": "Where Are We Alone ?",
 		"video": "https://youtu.be/-1ZVJaXQIso",
 		"image": "1771811344_457015449_1562397315.jpg"
 	},
@@ -1064,7 +1067,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-06-27T16:50:30+00:00",
 		"artists": "Gorillaz / The Kinks",
-		"title": "Feel Good On A Sunny Afternoon | Demon Détournement",
+		"title": "Feel Good On A Sunny Afternoon",
 		"image": "1549647980_1946119069_1358981353.jpg",
 		"links": { "Demon Détournement": SITE_URL + "/demondetournement", "Summer Booty 2024": "https://audioboots.org/Albums/SB2026" }
 	},
@@ -1140,7 +1143,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-04-02T05:46:10+00:00",
 		"artists": "The Clash / The Rolling Stones / Blondie",
-		"title": "The Magnificent Miss Rapture | 80s Mashed vol. 7",
+		"title": "The Magnificent Miss Rapture",
 		"image": "540094267_1004121154_1969074518.jpg",
 		"links": { "80s Mashed vol. 7": "https://audioboots.org/Albums/80sMashed7", "Mashmaker 4": SITE_URL + "/mashmaker4?miss" }
 	},
@@ -1197,7 +1200,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-02-14T15:52:34+00:00",
 		"artists": "Gorillaz / Womack & Womack",
-		"title": "Andromeda's Teardrops | Mashmaker 4",
+		"title": "Andromeda's Teardrops",
 		"image": "1564648277_695565599_1631581346.jpg",
 		"video": "https://youtu.be/_lpNqOghjQw",
 		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4?womack" }
@@ -1227,7 +1230,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-01-25T15:23:59+00:00",
 		"artists": "Blur / Pink Floyd",
-		"title": "Emily, There's No Other Play | A side",
+		"title": "Emily, There's No Other Play",
 		"image": "2083563027_726887975_1926822169.jpg"
 	},
 	{
@@ -1236,7 +1239,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-01-23T07:04:30+00:00",
 		"artists": "Pink Floyd / Blur",
-		"title": "There's No Other Way To See Emily Play | B side",
+		"title": "There's No Other Way To See Emily Play",
 		"image": "498652873_1110713963_481627834.jpg"
 	},
 	{
@@ -1388,8 +1391,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-09-28T05:33:39+00:00",
 		"artists": "Nirvana / Emilie Simon",
-		"title": "Come As You Are | piano version | AudioBoots Unplugged",
-		"image": "2106719030_1669722814_1571559421.jpg"
+		"title": "Come As You Are | piano version",
+		"image": "2106719030_1669722814_1571559421.jpg",
+		"links": { "AudioBoots Unplugged": SITE_URL + "/acoustic-unplugged?nirvana" }
 	},
 	{
 		"id": 52622,
@@ -1464,8 +1468,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-07-24T08:17:21+00:00",
 		"artists": "The Rolling Stones / Midnight Oil",
-		"title": "Beds Are On Fire | AudioBoots Unplugged",
-		"image": "118861762_1960361851_1570964406.jpg"
+		"title": "Beds Are On Fire",
+		"image": "118861762_1960361851_1570964406.jpg",
+		"links": { "AudioBoots Unplugged": SITE_URL + "/acoustic-unplugged?beds" }
 	},
 	{
 		"id": 50197,
@@ -1503,8 +1508,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-06-16T18:15:01+00:00",
 		"artists": "Everlast / Edie Brickell",
-		"title": "What I Am Is What It's Like | AudioBoots almost unplugged",
-		"image": "987706495_1406700327_916671251.jpg"
+		"title": "What I Am Is What It's Like",
+		"image": "987706495_1406700327_916671251.jpg",
+		"links": { "AudioBoots Unplugged": SITE_URL + "/acoustic-unplugged?what" }
 	},
 	{
 		"id": 48799,
@@ -1512,8 +1518,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-06-09T16:22:11+00:00",
 		"artists": "Echo & The Bunnymen / Fontaines DC",
-		"title": "The Roman Killing Moon Holiday | AudioBoots Unplugged",
-		"image": "1816314675_473230448_1778425474.jpg"
+		"title": "The Roman Killing Moon Holiday",
+		"image": "1816314675_473230448_1778425474.jpg",
+		"links": { "AudioBoots Unplugged": SITE_URL + "/acoustic-unplugged?moon" }
 	},
 	{
 		"id": 48764,
@@ -1530,7 +1537,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-06-01T08:36:58+00:00",
 		"artists": "Nouvelle Vague / The Cure",
-		"title": "Master And Servant Go To Bed | AudioBoots Unplugged",
+		"title": "Master And Servant Go To Bed",
 		"image": "1370652292_1128394543_591651073.jpg"
 	},
 	{
@@ -1837,7 +1844,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-09-12T17:43:35+00:00",
 		"artists": "Crazy Marjo",
-		"title": "En Direct Du Québec | nouvelle intro FRL",
+		"title": "En Direct Du Québec | intro FRL",
 		"image": "868824589_810483347_565922770.jpg"
 	},
 	{
@@ -2110,7 +2117,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-02-02T17:04:30+00:00",
 		"artists": "Gorillaz / Maxime Le Forestier",
-		"title": "Né Désolé | Face B",
+		"title": "Né Désolé",
 		"image": "1175633543_30694891_1242462639.jpg"
 	},
 	{
@@ -2119,7 +2126,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-02-01T03:26:21+00:00",
 		"artists": "Gorillaz / Maxime Le Forestier",
-		"title": "Désolé Quelque Part | Face A",
+		"title": "Désolé Quelque Part",
 		"image": "938603037_2088492973_3372160.jpg"
 	},
 	{
@@ -2280,7 +2287,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-07-26T06:27:27+00:00",
 		"artists": "Nick Cave / Bertrand Burgalat",
-		"title": "Red Right Hand | Cyclades remix",
+		"title": "Red Right Hand | Cyclades mix",
 		"video": "https://youtu.be/JIjItf7STOw",
 		"image": "96656443_1708642577_526614821.jpg"
 	},
@@ -2290,7 +2297,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-07-20T08:56:54+00:00",
 		"artists": "Phoenix / Joy Division",
-		"title": "Disorder | 1901 remix",
+		"title": "Disorder | 1901 mix",
 		"image": "1945778459_599925513_423768102.jpg"
 	},
 	{
@@ -2526,13 +2533,12 @@ var items = [
 const PLAYER_IMAGE = IMAGE_PATH + items[0].image;
 
 items.forEach(i => i.year = getYear(i));
-
+var years = distinct(items, "year");
 loadPlaylist();
 makePlaylistLink("all",  () => setPlaylist("all")); 
 makeFilters("year");
 playlistLinks.append(document.createElement("br"));
 makeFilters("artists");
-var years = distinct(allPlaylists.all,"year");
 
 if(isEmpty(window.startItem) || String.includes(window.startItem, "="))
 {
