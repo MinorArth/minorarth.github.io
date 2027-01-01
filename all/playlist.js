@@ -2532,11 +2532,12 @@ makePlaylistLink("all",  () => setPlaylist("all"));
 makeFilters("year");
 playlistLinks.append(document.createElement("br"));
 makeFilters("artists");
+var years = distinct(allPlaylists.all,"year");
 
 if(isEmpty(window.startItem) || String.includes(window.startItem, "="))
 {
 	var filterField = substringBefore(window.startItem, "=") || "year";
-	var filterValue = substringAfter(window.startItem, "=") || (new Date().getFullYear() + 1);
+	var filterValue = substringAfter(window.startItem, "=") || years[years.length - 1];
 	filterPlaylist(filterValue, filterField);
 	playFile(0, true);
 }
