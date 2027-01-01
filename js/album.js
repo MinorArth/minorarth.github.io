@@ -145,7 +145,7 @@ function loadPlaylist()
 
 	window.startItem = decodeURI(getQueryString() || getHash()).trim().toLowerCase();
 	if(startItem) {
-		var item = items?.find(i => i.n == startItem || i.title?.toLowerCase().includes(startItem) || i.artists?.toLowerCase().includes(startItem));
+		var item = items?.find(i => i.n == startItem || String.includes(i.songTitle || i.title, startItem) || String.includes(i.artists, startItem));
 		if(item) playFile(item, true);
 		refreshList();
 	}
