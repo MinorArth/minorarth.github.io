@@ -39,7 +39,6 @@ var items = [
 	{ 
 		title: "All Mashups",
 		url: "./all",
-		description: "+ by year",
 		producer: "Minor Arth",
 		image: "1776097760_1594834380_1481839478.jpg",
 	},
