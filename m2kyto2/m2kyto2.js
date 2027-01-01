@@ -43,7 +43,7 @@ var items = [
 		"producer": "satis5d",
 		"artists": "Ratt / The Outfield",
 		"title": "Round and Round Ain't Over",
-		"image": "1942803553_551002103_629548849.jpg"
+		"image": PLAYER_IMAGE
 	},
 	{
 		"id": 75138,
@@ -237,13 +237,13 @@ var items = [
 		"file": "https://hearthis.at/vxmfxz7w/dj-useo-mashups-to-knock-your-teeth-out-the-sequel-the-mix-disc-1/stream.mp3?s=Utz",
 		"artists": "Mashups To Knock Your Teeth Out!",
 		"title":  "The Sequel | Disc 1 preview",
-		"image": "1942803553_551002103_629548849.jpg"
+		"image": PLAYER_IMAGE
 	},
 	{
 		"file": "https://hearthis.at/vxmfxz7w/dj-useo-mashups-to-knock-your-teeth-out-the-sequel-the-mix-disc-2/stream.mp3?s=x2X",
 		"artists": "Mashups To Knock Your Teeth Out!",
 		"title":  "The Sequel | Disc 2 preview",
-		"image": "1942803553_551002103_629548849.jpg"
+		"image": PLAYER_IMAGE
 	}
 ];
 
