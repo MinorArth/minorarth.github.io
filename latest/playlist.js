@@ -964,8 +964,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2024-10-16T05:29:57+00:00",
 		"artists": "The Cure / Black Devil Disco Club",
-		"title": "Killing The Devil In Us | Halloween 2024",
-		"image": "1208766998_222712329_154311894.jpg"
+		"title": "Killing The Devil In Us",
+		"image": "1208766998_222712329_154311894.jpg",
+		"tags": "Halloween",
+		"links": { "Halloween 2024": "https://audioboots.org/Albums/AH2024" }
 	},
 	{
 		"id": 66779,
@@ -1355,8 +1357,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2023-10-13T16:00:21+00:00",
 		"artists": "Michael Jackson / Supertramp",
-		"title": "ThrillerBall | 40th anniversary | Halloween 2023",
-		"image": "1698049665_1581912565_1756820510.jpg"
+		"title": "ThrillerBall",
+		"tags": "Halloween",
+		"image": "1698049665_1581912565_1756820510.jpg",
+		"links": { "Halloween 2023": "https://audioboots.org/Albums/AH2023" }
 	},
 	{
 		"id": 53231,
@@ -1711,7 +1715,7 @@ var items = [
 		"artists": "Blur / John Lennon / Plastic Ono Band",
 		"title": "Happy Universal Xmas",
 		"image": "2081374487_327288522_575717561.jpg",
-		"links": { "AudioBoots Christmas Mashups 2022": "https://audioboots.org/Albums/XM2022" }
+		"links": { "Christmas 2022": "https://audioboots.org/Albums/XM2022" }
 	},
 	{
 		"id": 40384,
@@ -1775,8 +1779,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-10-21T06:36:46+00:00",
 		"artists": "Nick Cave / Poni Hoax",
-		"title": "Do You Love Me In Budapest ? | Halloween 2022",
-		"image": "592330812_1559704762_1539351823.jpg"
+		"title": "Do You Love Me In Budapest ?",
+		"image": "592330812_1559704762_1539351823.jpg",
+		"links": { "Halloween 2022": "https://audioboots.org/Albums/AH2022" }
 	},
 	{
 		"id": 38657,
@@ -1784,8 +1789,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-10-14T16:02:55+00:00",
 		"artists": "Tomcraft / Julee Cruise",
-		"title": "Into The Night Light | Twin mix | Halloween 2022",
-		"image": "1035664264_1515839882_1206398909.jpg"
+		"title": "Into The Night Light | Twin mix",
+		"image": "1035664264_1515839882_1206398909.jpg",
+		"links": { "Halloween 2022": "https://audioboots.org/Albums/AH2022" }
 	},
 	{
 		"id": 38466,
@@ -1793,9 +1799,10 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-10-09T06:00:49+00:00",
 		"artists": "PJ Harvey / Joy Division / Kendra Smith",
-		"title": "Down By The Water's Heart And Soul | Halloween 2024",
+		"title": "Down By The Water's Heart And Soul",
 		"video": "https://youtu.be/DR5d9AUJuWw",
-		"image": "683138273_969142924_1776035552.jpg"
+		"image": "683138273_969142924_1776035552.jpg",
+		"links": { "Halloween 2024": "https://audioboots.org/Albums/AH2024" }
 	},
 	{
 		"id": 38209,
@@ -1868,8 +1875,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2022-07-09T01:23:58+00:00",
 		"artists": "Killing Joke / Grace Jones / The Sisters Of Mercy",
-		"title": "Love Is More A Drug Like Blood | AudioBoots cover mashups",
-		"image": "852978860_487611578_1195809628.jpg"
+		"title": "Love Is More A Drug Like Blood",
+		"image": "852978860_487611578_1195809628.jpg",
+		"links": { "AudioBoots cover mashups": "https://audioboots.org/Albums/TACMA" }
 	},
 	{
 		"id": 34921,
@@ -1961,8 +1969,8 @@ var items = [
 		"file": "659162139_830974977_425686547.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-05-26T18:03:19+00:00",
-		"artists": "New Order",
-		"title": "As If Faith Was True | Mufti remix",
+		"artists": "Mufti / New Order",
+		"title": "As If Faith Was True",
 		"image": "1047187555_1280792848_1040739045.jpg"
 	},
 	{
@@ -1970,9 +1978,10 @@ var items = [
 		"file": "1901799122_641403539_573241316.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-05-23T06:08:41+00:00",
-		"artists": "New Order / Sophie Ellis-Bextor",
-		"title": "As If Faith Was True | Mufti edit | AudioBoots cover mashups album",
-		"image": "652255470_772308940_1666306162.jpg"
+		"artists": "Mufti / New Order / Sophie Ellis-Bextor",
+		"title": "As If Faith Was True",
+		"image": "652255470_772308940_1666306162.jpg",
+		"links": { "AudioBoots cover mashups": "https://audioboots.org/Albums/TACMA" }
 	},
 	{
 		"id": 33075,
@@ -2195,7 +2204,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-10-31T10:47:55+00:00",
 		"artists": "The B-52s / Joy Division",
-		"title": "She's Lost Control On Planet Claire | Halloween 1979",
+		"title": "She's Lost Control On Planet Claire",
+		"tags": "Halloween",
 		"video": "https://youtu.be/AI2UFoZVth0",
 		"image": "448849203_222228470_918427451.jpg"
 	},
@@ -2205,7 +2215,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-10-15T19:09:32+00:00",
 		"artists": "Joy Division / The Temptations",
-		"title": "Papa Was A Dead Soul | Halloween 2021",
+		"title": "Papa Was A Dead Soul",
+		"tags": "Halloween",
 		"image": "155295206_1093521939_1001009311.jpg"
 	},
 	{
@@ -2525,7 +2536,7 @@ makeFilters("artists");
 if(isEmpty(window.startItem) || String.includes(window.startItem, "="))
 {
 	var filterField = substringBefore(window.startItem, "=") || "year";
-	var filterValue = substringAfter(window.startItem, "=") || new Date().getFullYear();
+	var filterValue = substringAfter(window.startItem, "=") || (new Date().getFullYear() + 1);
 	filterPlaylist(filterValue, filterField);
 	playFile(0, true);
 }
