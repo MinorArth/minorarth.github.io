@@ -60,7 +60,7 @@ var items = [
 		"published": "2026-11-25T06:43:22+00:00",
 		"artists": "Angine De Poitrine / Deadmau5 / Nine Inch Nails",
 		"title": "Head Like Fabienk",
-		video: "https://youtu.be/KjF7lSf4z4Y",
+		"video": "https://youtu.be/KjF7lSf4z4Y",
 		"image": "1776097760_1594834380_1481839478.jpg"
 	},
 	{
@@ -90,6 +90,7 @@ var items = [
 		"title": "What's A Girl To Dracula ?",
 		"tags": "Halloween",
 		"image": "1303135874_1236503960_1426903226.jpg",
+		"video": "https://youtu.be/CU_BwFUL0x0",
 		"links": { "Halloween 2026": SITE_URL + "/ah2026?tame" }
 	},
 	{
@@ -111,6 +112,7 @@ var items = [
 		"title": "Don't Say You Love Henry Lee",
 		"tags": "Halloween",
 		"image": "1567046635_695427697_458683917.jpg",
+		"video": "https://youtu.be/CU_BwFUL0x0",
 		"links": { "Halloween 2026": SITE_URL + "/ah2026?tame" }
 	},
 	{
@@ -210,6 +212,7 @@ var items = [
 		"title": "Star Of Summer",
 		"tags": "Summer Booty 2026 | Mashmaker 4",
 		"image": "2110265191_1020054077_252067064.jpg",
+		"video": "https://youtu.be/Rqa0Lc2dFys",
 		"links": { "Summer Booty 2026": SITE_URL + "/sb2026?star", "Mashmaker 4": SITE_URL + "/mashmaker4" }
 	},
 	{
@@ -243,6 +246,7 @@ var items = [
 		"title": "Halo | Shaft mix",
 		"tags": "DM vol. 2",
 		"image": "2064715897_867373106_356381962.jpg",
+		"video": "https://youtu.be/CU_BwFUL0x0",
 		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?shaft" }
 	},
 	{
@@ -263,6 +267,7 @@ var items = [
 		"title": "9,000 Serpent Miles",
 		"tags": "Mashmaker 4",
 		"image": "62424416_1457729924_465811239.jpg",
+		"video": "https://youtu.be/s9jevfnHV3Q",
 		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4?zanias" }
 	},
 	{
@@ -314,6 +319,7 @@ var items = [
 		"title": "One Caress To Death",
 		"tags": "DM vol. 2",
 		"image": "1362557354_725264792_497116195.jpg",
+		"video": "https://vimeo.com/1182566048",
 		"links": { "DM vol. 2":  SITE_URL + "/dmvolume2?type" }
 	},
 	{
@@ -358,6 +364,7 @@ var items = [
 		"title": "The Lost Boys Celebration",
 		"tags": "Mash Celebration",
 		"image": "2046735582_910911530_566728520.jpg",
+		"video": "https://youtu.be/pMhay9FZUCc",
 		"links": { "Mash Celebration": SITE_URL + "/dmmashcelebration?lost" }
 	},
 	{
@@ -369,6 +376,7 @@ var items = [
 		"title": "But Not Tonight | Electric mix",
 		"tags": "Mash Celebration",
 		"image": "969221217_1399423473_1852338806.png",
+		"video": "https://youtu.be/njQ2HUs7w0U",
 		"links": { "Mash Celebration": SITE_URL + "/dmmashcelebration?lifelike" }
 	},
 	{
@@ -424,6 +432,7 @@ var items = [
 		"title": "Everybody's Got To Learn The Truth",
 		"tags": "DM vol. 2",
 		"image": "269636942_1764967492_285099587.jpg",
+		"video": "https://youtu.be/UOpZ-wO-DBY",
 		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?korgis" }
 	},
 	{
@@ -462,6 +471,7 @@ var items = [
 		"title": "I'm Afraid Of A Gun",
 		"tags": "DM vol. 2",
 		"image": "1199936640_244568952_355819890.jpg",
+		"video": "https://youtu.be/XdMTSEDxo0M",
 		"links": { "DM vol. 2":  SITE_URL + "/dmvolume2?afraid" }
 	},
 	{
@@ -482,7 +492,8 @@ var items = [
 		"published": "2026-01-08T07:30:23+00:00",
 		"artists": "David Bowie / Babylon Zoo",
 		"title": "Spaceman Oddity",
-		"image": "571778401_1371646042_270440403.jpg"
+		"image": "571778401_1371646042_270440403.jpg",
+		"video": "https://youtu.be/CLNil-TOSYU"
 	},
 	{
 		"id": 84577,
@@ -501,6 +512,7 @@ var items = [
 		"artists": "Stranger Things / Depeche Mode / Pink Floyd",
 		"title": "My Favourite Stranger Things",
 		"image": "1513775971_295950411_1451611515.jpg",
+		"video": "https://youtu.be/erbi-qdekBY",
 		"links": { "Mash Celebration": SITE_URL + "/dmmashcelebration?stranger" }
 	},
 	{
@@ -533,6 +545,7 @@ var items = [
 		"title": "Mercy Crush",
 		"tags": "DM vol. 2",
 		"image": "1049310295_754765804_2127245879.jpg",
+		"video": "https://youtu.be/erbi-qdekBY",
 		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?mercy" }
 	},
 	{
@@ -544,6 +557,7 @@ var items = [
 		"title": "Nothing | Sirius mix",
 		"tags": "DM vol. 2",
 		"image": "550138127_587874745_776135225.jpg",
+		"video": "https://youtu.be/S_fdlsUJuz8",
 		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?sirius" }
 	},
 	{
@@ -555,6 +569,7 @@ var items = [
 		"title": "New Dress | Defender mix",
 		"tags": "DM vol. 2 | Mash Celebration",
 		"image": "1721698455_164388453_1294626891.jpg",
+		"video": "https://youtu.be/8JjinVvgMnQ",
 		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?mesh" }
 	},
 	{
@@ -566,6 +581,7 @@ var items = [
 		"title": "I Feel The Levee Break",
 		"tags": "DM vol. 2",
 		"image": "1366444173_1628357294_1966321918.jpg",
+		"video": "https://youtu.be/_TcU5wb0Vsc",
 		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?levee" }
 	},
 	{
@@ -669,6 +685,7 @@ var items = [
 		"title": "Waiting For The Night | Arpegiator mix",
 		"tags": "DM vol. 1",
 		"image": "1697337059_946053160_98557722.jpg",
+		"video": "https://youtu.be/lf-7Yj2zDnw",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?jarre" }
 	},
 	{
@@ -738,7 +755,8 @@ var items = [
 		"artists": "Gorillaz / Prince / Radiohead / Vincent Price",
 		"title": "Intro",
 		"image": "549205241_1394535727_1494490251.jpg",
-		"links": { "Demon Détournement": SITE_URL + "/demondetournement" }
+		"video": "https://youtu.be/MWKWE_XsGVA",
+		"links": { "Demon Détournement": SITE_URL + "/demondetournement", "O Green Telephone World": "https://youtu.be/XUz32Zs4EiE" }
 	},
 	{
 		"id": 74708,
@@ -766,6 +784,7 @@ var items = [
 		"published": "2025-04-03T07:39:47+00:00",
 		"artists": "The Cure / Babylon Zoo",
 		"title": "Spaceman In A Forest",
+		"video": "https://youtu.be/4PgnbjPy3_Q",
 		"image": "379052754_1765362315_1000370734.jpg"
 	},
 	{
@@ -794,6 +813,7 @@ var items = [
 		"artists": "Tears For Fears / Depeche Mode",
 		"title": "Never Shout Again",
 		"image": "1763003201_1123673197_196675649.jpg",
+		"video": "https://youtu.be/D6RT2ogPu9U",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?shout" }
 	},
 	{
@@ -812,6 +832,7 @@ var items = [
 		"published": "2025-02-13T17:26:21+00:00",
 		"artists": "Joy Division / Wet Leg",
 		"title": "Isolation On A Chaise Longue",
+		"video": "https://youtu.be/6SuYw979GNs",
 		"image": "372990438_923064353_2103268493.jpg"
 	},
 	{
@@ -867,6 +888,7 @@ var items = [
 		"artists": "The Beatles / Depeche Mode",
 		"title": "The Things You Said Today | A-side",
 		"image": "893997111_672924943_400995054.jpg",
+		"video": "https://youtu.be/Nq3D8LNCNm0",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?things" }
 	},
 	{
@@ -924,6 +946,7 @@ var items = [
 		"published": "2024-11-08T18:19:27+00:00",
 		"artists": "The Cure / David Bowie",
 		"title": "Where Are We Alone ? | A-side",
+		"video": "https://youtu.be/-1ZVJaXQIso",
 		"image": "1771811344_457015449_1562397315.jpg"
 	},
 	{
@@ -980,6 +1003,7 @@ var items = [
 		"published": "2024-09-06T00:42:43+00:00",
 		"artists": "PJ Harvey / The Cure",
 		"title": "A Perfect Letter To Elise",
+		"video": "https://youtu.be/j-RuJ-BiK9Y",
 		"image": "780610271_1903182540_295539501.jpg"
 	},
 	{
@@ -989,6 +1013,7 @@ var items = [
 		"published": "2024-08-28T08:51:18+00:00",
 		"artists": "U2 / Tomoyasu Hotei",
 		"title": "Battle The Blue Sky | Kill Bill mix",
+		"video": "https://youtu.be/DxEtu0rZvBY",
 		"image": "1357411145_1780532464_205394299.jpg"
 	},
 	{
@@ -998,6 +1023,7 @@ var items = [
 		"published": "2024-08-21T07:00:15+00:00",
 		"artists": "Hooverphonic / The Cure",
 		"title": "Last Day In Eden",
+		"video": "https://youtu.be/x-0afDBrLlc",
 		"image": "1325731059_1479326090_526601115.jpg"
 	},
 	{
@@ -1027,6 +1053,7 @@ var items = [
 		"artists": "The Silencers / Depeche Mode",
 		"title": "Bulletproof Policy Of Truth",
 		"image": "321378251_821947349_596519717.jpg",
+		"video": "https://youtu.be/1ZVwD7-fWd0",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?policy" }
 	},
 	{
@@ -1170,6 +1197,7 @@ var items = [
 		"artists": "Gorillaz / Womack & Womack",
 		"title": "Andromeda's Teardrops | Mashmaker 4",
 		"image": "1564648277_695565599_1631581346.jpg",
+		"video": "https://youtu.be/_lpNqOghjQw",
 		"links": { "Mashmaker 4": SITE_URL + "/mashmaker4?womack" }
 	},
 	{
@@ -1188,6 +1216,7 @@ var items = [
 		"published": "2024-02-01T07:39:03+00:00",
 		"artists": "Chromatics / Bauhaus",
 		"title": "She's In Parties In The Dark",
+		"video": "https://youtu.be/tvgVQ8QKamE",
 		"image": "1030886736_834970239_239296039.jpg"
 	},
 	{
@@ -1215,6 +1244,7 @@ var items = [
 		"published": "2024-01-15T07:41:43+00:00",
 		"artists": "Depeche Mode",
 		"title": "Never Let Me Down Again | Dragons mix",
+		"video": "https://youtu.be/MMycWHUCzWs",
 		"image": "400758220_777305261_293315234.jpg"
 	},
 	{
@@ -1251,6 +1281,7 @@ var items = [
 		"published": "2023-12-05T15:54:45+00:00",
 		"artists": "Depeche Mode / Moby",
 		"title": "Before We Drown | Porcelain mix",
+		"video": "https://youtu.be/pMhay9FZUCc",
 		"image": "1549016111_275106421_978381509.jpg"
 	},
 	{
@@ -1260,6 +1291,7 @@ var items = [
 		"published": "2023-12-02T06:38:27+00:00",
 		"artists": "Moby / Depeche Mode",
 		"title": "Porcelain | Drown mix",
+		"video": "https://youtu.be/DxEtu0rZvBY",
 		"image": "323780564_1457486502_1959304467.jpg"
 	},
 	{
@@ -1314,6 +1346,7 @@ var items = [
 		"published": "2023-10-20T05:58:19+00:00",
 		"artists": "Kavinsky / Depeche Mode",
 		"title": "My Favourite Stranger Is Miles Away | ProtoVision mix",
+		"video": "https://youtu.be/YO4GEpnEsN0",
 		"image": "960573698_1470745835_1436081296.jpg"
 	},
 	{
@@ -1342,6 +1375,7 @@ var items = [
 		"artists": "Kavinsky / Depeche Mode",
 		"title": "Something To Do In Autodrive",
 		"image": "776688174_1168472281_248581402.jpg",
+		"video": "https://youtu.be/FD4xU1Oj8pE",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?kavinsky" }
 	},
 	{
@@ -1360,6 +1394,7 @@ var items = [
 		"published": "2023-09-21T06:18:40+00:00",
 		"artists": "The XX / New Order",
 		"title": "Crystalised | Murderised mix",
+		"video": "https://youtu.be/z20DDnTv07o",
 		"image": "1833865417_760292616_45605140.jpg"
 	},
 	{
@@ -1406,6 +1441,7 @@ var items = [
 		"published": "2023-08-10T15:45:23+00:00",
 		"artists": "Taxi Girl / Depeche Mode",
 		"title": "Photographiez Le Garçon | Life Is Strange FR mix",
+		"video": "https://youtu.be/WXMIItxcu3M",
 		"image": "1802402135_1733276493_1878418482.jpg"
 	},
 	{
@@ -1444,6 +1480,7 @@ var items = [
 		"published": "2023-06-28T08:32:12+00:00",
 		"artists": "Mylène Farmer / Jean-Louis Murat / Theatre Of Tragedy",
 		"title": "Début et Fin des Regrets",
+		"video": "https://youtu.be/DPd-69v-7n8",
 		"image": "1459491503_914623520_223586411.jpg"
 	},
 	{
@@ -1562,6 +1599,7 @@ var items = [
 		"published": "2023-03-23T04:48:20+00:00",
 		"artists": "Depeche Mode / Chromatics",
 		"title": "We Can Never Be Ghosts Again | 7th seal mix",
+		"video": "https://youtu.be/rxzD55cGAnU",
 		"image": "799652741_764240805_1882927705.jpg"
 	},
 	{
@@ -1580,6 +1618,7 @@ var items = [
 		"published": "2023-03-07T16:07:41+00:00",
 		"artists": "Khruangbin / The Smiths",
 		"title": "So We Won't Forget The Boy With The Thorn In His Side",
+		"video": "https://youtu.be/AUu8pPGB0Gg",
 		"image": "891726533_38761605_423488426.jpg"
 	},
 	{
@@ -1661,6 +1700,7 @@ var items = [
 		"published": "2022-12-27T06:45:04+00:00",
 		"artists": "Radiohead / José González",
 		"title": "There, There, In Our Nature",
+		"video": "https://youtu.be/rVO3T5eVs2I",
 		"image": "1393928144_1361713747_860723147.jpg"
 	},
 	{
@@ -1668,10 +1708,10 @@ var items = [
 		"file": "1775434590_1673428856_1888620539.mp3",
 		"producer": "Minor Arth",
 		"published": "2022-12-16T05:57:13+00:00",
-		"artists": "Blur / John Lennon & Plastic Ono Band",
+		"artists": "Blur / John Lennon / Plastic Ono Band",
 		"title": "Happy Universal Xmas",
 		"image": "2081374487_327288522_575717561.jpg",
-		"links": { "AudioBoots Christmas Mashups 2022": "" }
+		"links": { "AudioBoots Christmas Mashups 2022": "https://audioboots.org/Albums/XM2022" }
 	},
 	{
 		"id": 40384,
@@ -1726,6 +1766,7 @@ var items = [
 		"published": "2022-10-31T06:52:03+00:00",
 		"artists": "Deadmau5 / Gorillaz / The Clash",
 		"title": "Ghosts Should Stay On Cracker Island",
+		"video": "https://youtu.be/HfWa-1Tomp0",
 		"image": "1067365369_102947727_1041941759.jpg"
 	},
 	{
@@ -1753,6 +1794,7 @@ var items = [
 		"published": "2022-10-09T06:00:49+00:00",
 		"artists": "PJ Harvey / Joy Division / Kendra Smith",
 		"title": "Down By The Water's Heart And Soul | Halloween 2024",
+		"video": "https://youtu.be/DR5d9AUJuWw",
 		"image": "683138273_969142924_1776035552.jpg"
 	},
 	{
@@ -1807,6 +1849,7 @@ var items = [
 		"published": "2022-07-28T03:38:40+00:00",
 		"artists": "Chromatics / Amy Winehouse / Depeche Mode",
 		"title": "You Know It's No Good",
+		"video": "https://youtu.be/WKgYMVw8YIo",
 		"image": "963188243_1684664377_1810922753.jpg"
 	},
 	{
@@ -1835,6 +1878,7 @@ var items = [
 		"published": "2022-06-29T20:22:47+00:00",
 		"artists": "Blur",
 		"title": "The Star Shaped Mr Men Show",
+		"video": "https://youtu.be/eKV0HFf7Jq4",
 		"image": "1579860114_529437630_732317539.jpg"
 	},
 	{
@@ -1854,6 +1898,7 @@ var items = [
 		"artists": "Depeche Mode / Chromatics",
 		"title": "Love On The Windscreen",
 		"image": "362413417_2117028290_242313076.jpg",
+		"video": "https://youtu.be/msqqXcLB5jI",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?chromatics", "Mash Celebration": SITE_URL + "/dmmashcelebration?chromatics" }
 	},
 	{
@@ -1963,6 +2008,7 @@ var items = [
 		"published": "2022-04-27T18:46:32+00:00",
 		"artists": "Animal Collective / Gorillaz / Little Dragon",
 		"title": "Prester John's Empire Ants",
+		"video": "https://youtu.be/z3Adqe7kvTI",
 		"image": "2030100010_1790186703_1233846059.jpg"
 	},
 	{
@@ -1981,6 +2027,7 @@ var items = [
 		"published": "2022-04-18T03:03:54+00:00",
 		"artists": "Joy Division / Alain Bashung",
 		"title": "Exercice 1: Freine | Mashung remix",
+		"video": "https://youtu.be/uS9d-9xBuQA",
 		"image": "1042880507_550343536_1486875531.jpg"
 	},
 	{
@@ -1999,6 +2046,7 @@ var items = [
 		"published": "2022-03-22T07:15:21+00:00",
 		"artists": "Gorillaz / Dave Gahan / Iggy Pop / Grace Jones",
 		"title": "Use Every Planet For Nightclubbing",
+		"video": "https://youtu.be/dtN6gUHhtlo",
 		"image": "2025876028_66837774_151307100.jpg"
 	},
 	{
@@ -2101,6 +2149,7 @@ var items = [
 		"artists": "Archive / Depeche Mode",
 		"title": "Wrong Pulse",
 		"image": "1524081444_795137241_1423155769.jpg",
+		"video": "https://youtu.be/F2kThJzpBWw",
 		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?wrong" }
 	},
 	{
@@ -2118,7 +2167,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-11-21T19:19:09+00:00",
 		"artists": "Wejdene / The Supremes",
-		"title": "Je t'aime de ouf | Supreme remix",
+		"title": "Je t'aime de ouf | Supreme mix",
 		"image": "379055984_1876365602_981125673.jpg"
 	},
 	{
@@ -2127,7 +2176,8 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-11-16T07:35:44+00:00",
 		"artists": "Joy Division / Alain Bashung",
-		"title": "Fantaisie Passover | Mashung remix",
+		"title": "Fantaisie Passover | Mashung mix",
+		"video": "https://youtu.be/h73m_G_iWAo",
 		"image": "370683841_1549311046_115728844.jpg"
 	},
 	{
@@ -2136,7 +2186,7 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-11-08T17:30:39+00:00",
 		"artists": "Oasis / Happy Mondays",
-		"title": "Kinky Supersonic Afro | Madchester United remix",
+		"title": "Kinky Supersonic Afro",
 		"image": "1436690933_1585912070_1702457636.jpg"
 	},
 	{
@@ -2146,6 +2196,7 @@ var items = [
 		"published": "2021-10-31T10:47:55+00:00",
 		"artists": "The B-52s / Joy Division",
 		"title": "She's Lost Control On Planet Claire | Halloween 1979",
+		"video": "https://youtu.be/AI2UFoZVth0",
 		"image": "448849203_222228470_918427451.jpg"
 	},
 	{
@@ -2164,6 +2215,7 @@ var items = [
 		"published": "2021-10-04T06:51:47+00:00",
 		"artists": "Depeche Mode / Massive Attack",
 		"title": "Home Protection",
+		"video": "https://youtu.be/QoJakNJ5VYg",
 		"image": "1154157856_346636675_1320764892.jpg"
 	},
 	{
@@ -2218,6 +2270,7 @@ var items = [
 		"published": "2021-07-26T06:27:27+00:00",
 		"artists": "Nick Cave / Bertrand Burgalat",
 		"title": "Red Right Hand | Cyclades remix",
+		"video": "https://youtu.be/JIjItf7STOw",
 		"image": "96656443_1708642577_526614821.jpg"
 	},
 	{
@@ -2245,8 +2298,9 @@ var items = [
 		"producer": "Minor Arth",
 		"published": "2021-06-18T18:44:09+00:00",
 		"artists": "Depeche Mode / David Bowie",
-		"title": "A Question of Time and Space, Boy",
+		"title": "A Question of Time And Space, Boy",
 		"image": "2109137829_1544444479_953500093.jpg",
+		"video": "https://youtu.be/Gz4_Tn0pmf0",
 		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?bowie", "Mash Celebration": SITE_URL + "/dmmashcelebration?bowie", "Bowie": SITE_URL + "/bowie" }
 	},
 	{
@@ -2256,6 +2310,7 @@ var items = [
 		"published": "2021-06-03T22:17:18+00:00",
 		"artists": "The Doors / Simple Minds",
 		"title": "Don't You Forget About Me Two Times",
+		"video": "https://youtu.be/OzeIIXp2IxY",
 		"image": "188675859_1422273051_2037829216.jpg"
 	},
 	{
@@ -2275,6 +2330,7 @@ var items = [
 		"published": "2021-04-03T05:03:33+00:00",
 		"artists": "Joy Division / Fontaines DC",
 		"title": "Televised Leaders Of Mind",
+		"video": "https://youtu.be/SBX8CCU0hPg",
 		"image": "75625813_831851651_1584333195.jpg"
 	},
 	{
@@ -2293,6 +2349,7 @@ var items = [
 		"published": "2021-03-09T19:49:31+00:00",
 		"artists": "Wall Of Voodoo / Joy Division / Kat Onoma",
 		"title": "The Mexican Radio Transmission",
+		"video": "https://youtu.be/hxTGhrSALT4",
 		"image": "1263700216_1998650632_883514128.jpg"
 	},
 	{
@@ -2303,6 +2360,7 @@ var items = [
 		"artists": "Depeche Mode / Receiver",
 		"title": "Only When I Lose My Useless Ghost Curse",
 		"image": "1218727003_1904559271_2105981447.jpg",
+		"video": "https://youtu.be/k2Rwdx1zEvU",
 		"links": { "DM vol. 3": SITE_URL + "/dmvolume3?ghost" }
 	},
 	{
@@ -2312,6 +2370,7 @@ var items = [
 		"published": "2021-02-24T06:50:41+00:00",
 		"artists": "The Cure / Superorganism",
 		"title": "Close To Famous",
+		"video": "https://youtu.be/5vS_py_0sB4",
 		"image": "1754702449_82155195_1270705720.jpg"
 	},
 	{
@@ -2322,6 +2381,7 @@ var items = [
 		"artists": "Pink Floyd / Depeche Mode",
 		"title": "One Of These Clean Days",
 		"image": "1355645944_1124524783_860623310.jpg",
+		"video": "https://youtu.be/q5U8O7WZkrM",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?clean" }
 	},
 	{
@@ -2341,6 +2401,7 @@ var items = [
 		"artists": "Kraftwerk / Depeche Mode",
 		"title": "Halo Robots",
 		"image": "1517760380_736358051_722969622.jpg",
+		"video": "https://youtu.be/m8zUtJlff_g",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?robots" }
 	},
 	{
@@ -2351,6 +2412,7 @@ var items = [
 		"artists": "Kraftwerk / Depeche Mode / The Stranglers",
 		"title": "Strange Model",
 		"image": "31169987_570877271_795201279.jpg",
+		"video": "https://youtu.be/pz83tO_aTyM",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?strange" }
 	},
 	{
@@ -2361,6 +2423,7 @@ var items = [
 		"artists": "Kraftwerk / Depeche Mode",
 		"title": "People Are Numbers",
 		"image": "1325777255_834725289_978931676.jpg",
+		"video": "https://youtu.be/guY627o9bLU",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?people" }
 	},
 	{
@@ -2370,6 +2433,7 @@ var items = [
 		"published": "2020-12-13T19:26:42+00:00",
 		"artists": "Radiohead / Joy Division / New Order",
 		"title": "Lotus Heart and Flower Soul | Radiovision mix",
+		"video": "https://youtu.be/kOVrJnd669c",
 		"image": "112025063_625343468_466302172.jpg"
 	},
 	{
@@ -2380,6 +2444,7 @@ var items = [
 		"artists": "The Cure / Depeche Mode",
 		"title": "Burn In My Shoes",
 		"image": "668219395_1793510442_1524794310.jpg",
+		"video": "https://youtu.be/TFOJ7QWNnqw",
 		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?cure" }
 	},
 	{
@@ -2400,6 +2465,7 @@ var items = [
 		"artists": "The Rolling Stones / Depeche Mode",
 		"title": "Gimme Disease",
 		"image": "1601254446_1897991313_212754089.jpg",
+		"video": "https://youtu.be/ESx-DHaT7hY",
 		"links": { "DM vol. 2": SITE_URL + "/dmvolume1?gimme" }
 	},
 	{
@@ -2410,6 +2476,7 @@ var items = [
 		"artists": "Depeche Mode / Curses",
 		"title": "Surrender Celebration",
 		"image": "538570564_1250100579_1044768237.jpg",
+		"video": "https://youtu.be/AHcUZkA1zsE",
 		"links": { "DM vol. 1": SITE_URL + "/dmvolume1?curses", "Mash Celebration": SITE_URL + "/dmmashcelebration" }
 	},
 	{
@@ -2420,6 +2487,7 @@ var items = [
 		"artists": "U2 / Depeche Mode",
 		"title": "Lemon In My Eyes",
 		"image": "1702650488_1814906009_851725403.jpg",
+		"video": "https://youtu.be/W8N-BNBRn00",
 		"links": { "DM vol. 2": SITE_URL + "/dmvolume2?U2" }
 	},
 	{
@@ -2429,6 +2497,7 @@ var items = [
 		"published": "2020-10-13T00:21:59+00:00",
 		"artists": "Lana Del Rey / Bob Moses",
 		"title": "Tearing Up Blue Jeans",
+		"video": "https://youtu.be/oHFGZXxy-JA",
 		"image": "1083971073_1540402542_2056687936.jpg"
 	},
 	{
@@ -2438,6 +2507,7 @@ var items = [
 		"published": "2020-10-12T22:25:18+00:00",
 		"artists": "U2 / David Bowie",
 		"title": "With Or Without Heroes",
+		"video": "https://youtu.be/4llzRpcHFE0",
 		"image": "693927699_560582344_1020182788.jpg"
 	}
 ];
