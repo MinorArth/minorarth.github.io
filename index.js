@@ -14,7 +14,7 @@ const AUDIO_TYPE = ".mp3";
 const IMAGE_TYPE = ".jpg";
 
 var links = {
-	"Latest": "latest",
+	"All Mashups": "all",
 	"remix.audio": "https://remix.audio/profile/minorarth",
 	"YouTube": "https://www.youtube.com/@MinorArth",
 	"Facebook": "https://www.facebook.com/MinorArthMashup"
@@ -24,7 +24,7 @@ var items = [
 	{ 
 		type: "category",
 		title: "Latest",
-		url: "./latest",
+		url: "./all",
 	},
 	{
 		url: "./dmvolume3",
@@ -37,8 +37,8 @@ var items = [
 		nbTracks: 26
 	},
 	{ 
-		title: "Latest Mashups",
-		url: "./latest",
+		title: "All Mashups",
+		url: "./all",
 		description: "+ by year",
 		producer: "Minor Arth",
 		image: "1776097760_1594834380_1481839478.jpg",
